@@ -9,40 +9,28 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 96.29s
+- Runtime: 182.95s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-11-28 17:21:16 HST (2026-11-29T03:21:16Z) in 96.29s
+- Fresh scan at 2026-11-29 02:26:50 HST (2026-11-29T12:26:50Z) in 182.95s
 - Window: last 3600s
-- Discovered: 208 | in scope: 99 | gated: 8 | inspected: 8
-- Passed all 3: **0** | near passes: 8 | newly flagged: 0
+- Discovered: 206 | in scope: 82 | gated: 4 | inspected: 4
+- Passed all 3: **0** | near passes: 4 | newly flagged: 0
 
-- NEAR NAUGHTY  `436BcX8hF6ERozLniyL8d75bVJbRvxJJtdroKWC2pump` score=49 [Fomo](https://fomo.family/tokens/solana/436BcX8hF6ERozLniyL8d75bVJbRvxJJtdroKWC2pump)
+- NEAR NPC `28rVTSCz9cLUnDo1Lq63T5YbwDwFMqz2wcVFxqsVpump` score=38 [Fomo](https://fomo.family/tokens/solana/28rVTSCz9cLUnDo1Lq63T5YbwDwFMqz2wcVFxqsVpump)
+  - WHY THIS COULD FAIL: Liquidity is only $11,202; a modest sell can move the price sharply
+  - WHY THIS COULD FAIL: Primary trading history is only 0.6 hours old
+- NEAR WISHFROG `CBBgaKyp1wiwnW4jCA1LVfGUxChHhUsQG5W7vFLFpump` score=49 [Fomo](https://fomo.family/tokens/solana/CBBgaKyp1wiwnW4jCA1LVfGUxChHhUsQG5W7vFLFpump)
   - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Liquidity is only $3,243; a modest sell can move the price sharply
-- NEAR LOKI `E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump` score=46 [Fomo](https://fomo.family/tokens/solana/E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump)
-  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Already up 389% in 24h - late entry risk even if under the blowoff cap
-- NEAR boomer `6o1CUpyRqTbuop8Sx7vjS8e2yLiiv6USdx1P9cLChPP4` score=45 [Fomo](https://fomo.family/tokens/solana/6o1CUpyRqTbuop8Sx7vjS8e2yLiiv6USdx1P9cLChPP4)
-  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Already up 382% in 24h - late entry risk even if under the blowoff cap
+  - WHY THIS COULD FAIL: Already up 392% in 24h - late entry risk even if under the blowoff cap
 - NEAR WHIPLASH `29xujV5iDZAs5Ek1pm76nBN6yh1y3CiQoeAPweKtdWGz` score=44 [Fomo](https://fomo.family/tokens/solana/29xujV5iDZAs5Ek1pm76nBN6yh1y3CiQoeAPweKtdWGz)
   - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Already up 208% in 24h - late entry risk even if under the blowoff cap
-- NEAR BАLLS `3zrRdFjercnTujmFC5tQsqguSihfhxrL7g8karxRy2Ef` score=38 [Fomo](https://fomo.family/tokens/solana/3zrRdFjercnTujmFC5tQsqguSihfhxrL7g8karxRy2Ef)
+  - WHY THIS COULD FAIL: Already up 264% in 24h - late entry risk even if under the blowoff cap
+- NEAR LOKI `E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump` score=41 [Fomo](https://fomo.family/tokens/solana/E3271Le2YAzDK5ZyHwSwhg7gsrsGBL9LoUmZH7Cipump)
   - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Already up 376% in 24h - late entry risk even if under the blowoff cap
-- NEAR MoonGirl `22k5aDKQGnDzaZ2Gf95y4d5SpJjvwkCYNj3xjv61GgFE` score=34 [Fomo](https://fomo.family/tokens/solana/22k5aDKQGnDzaZ2Gf95y4d5SpJjvwkCYNj3xjv61GgFE)
-  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Liquidity is only $32,277; a modest sell can move the price sharply
-- NEAR CIPHER `GBizcZPSFbYiHSvKkBKTf8gtRY2gD9ezDgiXHxs6pump` score=33 [Fomo](https://fomo.family/tokens/solana/GBizcZPSFbYiHSvKkBKTf8gtRY2gD9ezDgiXHxs6pump)
-  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Primary trading history is only 0.1 hours old
-- NEAR GORP `EQawQsp3UNXR62yNGeoMG3LCFfrJrfSDHDNd6XMGJZCw` score=31 [Fomo](https://fomo.family/tokens/solana/EQawQsp3UNXR62yNGeoMG3LCFfrJrfSDHDNd6XMGJZCw)
-  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Liquidity is only $31,451; a modest sell can move the price sharply
+  - WHY THIS COULD FAIL: Already up 767% in 24h - late entry risk even if under the blowoff cap
 
 ## Coverage
 
