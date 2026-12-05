@@ -9,25 +9,19 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 92.61s
+- Runtime: 90.31s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-04 13:45:09 HST (2026-12-04T23:45:09Z) in 92.61s
+- Fresh scan at 2026-12-04 18:46:54 HST (2026-12-05T04:46:54Z) in 90.31s
 - Window: last 3600s
-- Discovered: 195 | in scope: 99 | gated: 3 | inspected: 3
-- Passed all 3: **0** | near passes: 3 | newly flagged: 0
+- Discovered: 183 | in scope: 76 | gated: 1 | inspected: 1
+- Passed all 3: **0** | near passes: 1 | newly flagged: 0
 
-- NEAR FLOKIMAS `t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump` score=52 [Fomo](https://fomo.family/tokens/solana/t3neVPXpDentdcHxWgCPNrSu1i6LDTKKysJrqBmpump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 24.0% of supply
-  - WHY THIS COULD FAIL: Liquidity is only $3,895; a modest sell can move the price sharply
-- NEAR LFranc `AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump` score=40 [Fomo](https://fomo.family/tokens/solana/AnDmucFqwCRBRG5KDpwtYpxKvcaB754kR858iYGCpump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 13.3% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 42.2% of supply
-- NEAR Dafskul `B1SnDYQ6Jm9yRkBRWZUrB638Yd8b64UWatSJrESPpump` score=33 [Fomo](https://fomo.family/tokens/solana/B1SnDYQ6Jm9yRkBRWZUrB638Yd8b64UWatSJrESPpump)
-  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
-  - WHY THIS COULD FAIL: Primary trading history is only 0.1 hours old
+- NEAR Cassie `6npjPaaVf3CbkwDPrd8753BTEGPDDf9PvRK91vmXpump` score=37 [Fomo](https://fomo.family/tokens/solana/6npjPaaVf3CbkwDPrd8753BTEGPDDf9PvRK91vmXpump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 21.3% of supply
+  - WHY THIS COULD FAIL: Already up 615% in 24h - late entry risk even if under the blowoff cap
 
 ## Coverage
 
