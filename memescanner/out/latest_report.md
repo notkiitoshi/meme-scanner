@@ -9,25 +9,37 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 117.34s
+- Runtime: 101.16s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-05 17:52:41 HST (2026-12-06T03:52:41Z) in 117.34s
+- Fresh scan at 2026-12-06 03:09:39 HST (2026-12-06T13:09:39Z) in 101.16s
 - Window: last 3600s
-- Discovered: 244 | in scope: 110 | gated: 3 | inspected: 3
-- Passed all 3: **0** | near passes: 3 | newly flagged: 0
+- Discovered: 214 | in scope: 90 | gated: 7 | inspected: 7
+- Passed all 3: **0** | near passes: 7 | newly flagged: 0
 
-- NEAR qrBTC `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump` score=76 [Fomo](https://fomo.family/tokens/solana/DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 23.6% of supply
-  - WHY THIS COULD FAIL: Already up 628% in 24h - late entry risk even if under the blowoff cap
-- NEAR GYATT `4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump` score=54 [Fomo](https://fomo.family/tokens/solana/4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump)
-  - WHY THIS COULD FAIL: Insider networks still cluster ~11.0% of supply (upper bound; wallets may overlap)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 25.8% of supply
-- NEAR qDesk `7JTyCTPTuH4yH1giJ2yheYec7b2ii2g9jr3Bmja8pump` score=40 [Fomo](https://fomo.family/tokens/solana/7JTyCTPTuH4yH1giJ2yheYec7b2ii2g9jr3Bmja8pump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 28.3% of supply
-  - WHY THIS COULD FAIL: Already up 414% in 24h - late entry risk even if under the blowoff cap
+- NEAR Blip `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump` score=48 [Fomo](https://fomo.family/tokens/solana/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump)
+  - WHY THIS COULD FAIL: 1 secondary pool(s) appear unlocked
+  - WHY THIS COULD FAIL: Unlocked secondary meteoraDlmm A2f8cNCS... holds ~$7,503 and can be yanked
+- NEAR BOBO `7pYXZoSNhNauk7dj3xfeimnkf7bponBh9eB3NNupump` score=48 [Fomo](https://fomo.family/tokens/solana/7pYXZoSNhNauk7dj3xfeimnkf7bponBh9eB3NNupump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 19.5% of supply
+  - WHY THIS COULD FAIL: Liquidity is only $3,890; a modest sell can move the price sharply
+- NEAR RUDOLPH `E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump` score=39 [Fomo](https://fomo.family/tokens/solana/E81j5EQYfeSUAVwJeZioWunR9dRCzemu2xHMw9Jmpump)
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.7% and can dump
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 36.5% of supply
+- NEAR QPANIC `7ox1gVKpujzYaj33X7XfNGdTmDezUuBxaUkQ9Gny1Bir` score=30 [Fomo](https://fomo.family/tokens/solana/7ox1gVKpujzYaj33X7XfNGdTmDezUuBxaUkQ9Gny1Bir)
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 8.9% and can dump
+  - WHY THIS COULD FAIL: Already up 721% in 24h - late entry risk even if under the blowoff cap
+- NEAR VAULT `G5s39pVC5NCjFMx51wWAVFwoSHrodgfSHPYMhvxTa39` score=42 [Fomo](https://fomo.family/tokens/solana/G5s39pVC5NCjFMx51wWAVFwoSHrodgfSHPYMhvxTa39)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: Liquidity is only $68,605; a modest sell can move the price sharply
+- NEAR QRL `EbCLceQ6XRxsHjnY477Ptoq7dFPcq5HF7b889wjbfenS` score=41 [Fomo](https://fomo.family/tokens/solana/EbCLceQ6XRxsHjnY477Ptoq7dFPcq5HF7b889wjbfenS)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.2% and can dump
+- NEAR Rabbit `8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda` score=39 [Fomo](https://fomo.family/tokens/solana/8FUWEnUywLsUdtnBtXtr6NrJhnzs2PsgH5gHcCijgEda)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 26.7% of supply
+  - WHY THIS COULD FAIL: Already up 522% in 24h - late entry risk even if under the blowoff cap
 
 ## Coverage
 
