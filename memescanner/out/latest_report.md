@@ -9,28 +9,28 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 115.04s
+- Runtime: 90.29s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-08 07:11:52 HST (2026-12-08T17:11:52Z) in 115.04s
+- Fresh scan at 2026-12-08 16:46:58 HST (2026-12-09T02:46:58Z) in 90.29s
 - Window: last 3600s
-- Discovered: 225 | in scope: 108 | gated: 4 | inspected: 4
+- Discovered: 189 | in scope: 82 | gated: 4 | inspected: 4
 - Passed all 3: **0** | near passes: 4 | newly flagged: 0
 
-- NEAR CATMAS `GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump` score=42 [Fomo](https://fomo.family/tokens/solana/GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.6% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 23.3% of supply
-- NEAR CORGI `AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump` score=50 [Fomo](https://fomo.family/tokens/solana/AsSWrJhrrRLMcU6F2KgUxWmWBNfnSM6CVuWWVDp6pump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 18.9% of supply
-  - WHY THIS COULD FAIL: Liquidity is only $3,470; a modest sell can move the price sharply
-- NEAR Olive `Riq9RfkkjdVPWtH9nW7nfcJ7B7KURT5QZco7p49Re74` score=38 [Fomo](https://fomo.family/tokens/solana/Riq9RfkkjdVPWtH9nW7nfcJ7B7KURT5QZco7p49Re74)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.3% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 25.2% of supply
-- NEAR WCAT `5BsttaLcXq6EBXVmwxrkrbeFgGMgkMvAcZtn61adghn4` score=54 [Fomo](https://fomo.family/tokens/solana/5BsttaLcXq6EBXVmwxrkrbeFgGMgkMvAcZtn61adghn4)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 74.7% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 84.2% of supply
+- NEAR CATMAS `GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump` score=43 [Fomo](https://fomo.family/tokens/solana/GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 19.6% of supply
+  - WHY THIS COULD FAIL: Already up 742% in 24h - late entry risk even if under the blowoff cap
+- NEAR KITTLE `G7bBXcKkTfu831xDouhuAoyvzHjnRe85scLMq6gt4YHb` score=42 [Fomo](https://fomo.family/tokens/solana/G7bBXcKkTfu831xDouhuAoyvzHjnRe85scLMq6gt4YHb)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 29.6% of supply
+  - WHY THIS COULD FAIL: Already up 518% in 24h - late entry risk even if under the blowoff cap
+- NEAR MAXX `CLMPPCHZ3Kd9YjAvdC9kSs8WuoXKm7FTuNYP31vt9Qdp` score=23 [Fomo](https://fomo.family/tokens/solana/CLMPPCHZ3Kd9YjAvdC9kSs8WuoXKm7FTuNYP31vt9Qdp)
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 8.9% and can dump
+  - WHY THIS COULD FAIL: Already up 742% in 24h - late entry risk even if under the blowoff cap
+- NEAR UNRAPE `63VaDEYCnXg1C212Xc95n6Nd2xvL2QpcjUc2i2Zipump` score=50 [Fomo](https://fomo.family/tokens/solana/63VaDEYCnXg1C212Xc95n6Nd2xvL2QpcjUc2i2Zipump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 26.4% of supply
+  - WHY THIS COULD FAIL: Liquidity is only $4,224; a modest sell can move the price sharply
 
 ## Coverage
 
