@@ -9,28 +9,22 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 91.92s
+- Runtime: 150.96s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-09 20:42:55 HST (2026-12-10T06:42:55Z) in 91.92s
+- Fresh scan at 2026-12-10 13:37:23 HST (2026-12-10T23:37:23Z) in 150.96s
 - Window: last 3600s
-- Discovered: 178 | in scope: 71 | gated: 4 | inspected: 4
-- Passed all 3: **0** | near passes: 4 | newly flagged: 0
+- Discovered: 242 | in scope: 108 | gated: 2 | inspected: 2
+- Passed all 3: **0** | near passes: 2 | newly flagged: 0
 
-- NEAR TWEET `7LKN7igaqf31sUyTvY7W4FanNpeJ5uwkpXomKv1xpump` score=38 [Fomo](https://fomo.family/tokens/solana/7LKN7igaqf31sUyTvY7W4FanNpeJ5uwkpXomKv1xpump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 20.6% of supply
-  - WHY THIS COULD FAIL: Already up 826% in 24h - late entry risk even if under the blowoff cap
-- NEAR CLAWDE `Bd5sB26KWH4AWefbrSHp46rRqgnRQEdCdhym4ooMPMk3` score=23 [Fomo](https://fomo.family/tokens/solana/Bd5sB26KWH4AWefbrSHp46rRqgnRQEdCdhym4ooMPMk3)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 8.9% and can dump
-  - WHY THIS COULD FAIL: Already up 786% in 24h - late entry risk even if under the blowoff cap
-- NEAR QPASS `2VMVKoPxT6frfWNiJdHsQj9nJRpTnGZhzuEvAQwvpump` score=36 [Fomo](https://fomo.family/tokens/solana/2VMVKoPxT6frfWNiJdHsQj9nJRpTnGZhzuEvAQwvpump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 26.5% of supply
-  - WHY THIS COULD FAIL: Already up 545% in 24h - late entry risk even if under the blowoff cap
-- NEAR YouTube `3PgL2MKKis3ZHqqUyKbXxvA719wEdEEecEuDzd1Apump` score=29 [Fomo](https://fomo.family/tokens/solana/3PgL2MKKis3ZHqqUyKbXxvA719wEdEEecEuDzd1Apump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 54.3% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 70.1% of supply
+- NEAR VOICES `5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices` score=37 [Fomo](https://fomo.family/tokens/solana/5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices)
+  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
+  - WHY THIS COULD FAIL: Already up 475% in 24h - late entry risk even if under the blowoff cap
+- NEAR FTKC `8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump` score=34 [Fomo](https://fomo.family/tokens/solana/8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump)
+  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
+  - WHY THIS COULD FAIL: Already up 577% in 24h - late entry risk even if under the blowoff cap
 
 ## Coverage
 
