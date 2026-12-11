@@ -9,22 +9,28 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 150.96s
+- Runtime: 77.09s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-10 13:37:23 HST (2026-12-10T23:37:23Z) in 150.96s
+- Fresh scan at 2026-12-11 02:20:48 HST (2026-12-11T12:20:48Z) in 77.09s
 - Window: last 3600s
-- Discovered: 242 | in scope: 108 | gated: 2 | inspected: 2
-- Passed all 3: **0** | near passes: 2 | newly flagged: 0
+- Discovered: 206 | in scope: 97 | gated: 4 | inspected: 4
+- Passed all 3: **0** | near passes: 4 | newly flagged: 0
 
-- NEAR VOICES `5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices` score=37 [Fomo](https://fomo.family/tokens/solana/5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices)
-  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Already up 475% in 24h - late entry risk even if under the blowoff cap
-- NEAR FTKC `8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump` score=34 [Fomo](https://fomo.family/tokens/solana/8Wr9kSZcE7Vs69gtfYaFoRM9BeWnW2GtDH3E17UPpump)
-  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Already up 577% in 24h - late entry risk even if under the blowoff cap
+- NEAR SUKI `4uCFxDBzH7NnXsxdiKVUN3qbibmenR6CquLUMkrapump` score=52 [Fomo](https://fomo.family/tokens/solana/4uCFxDBzH7NnXsxdiKVUN3qbibmenR6CquLUMkrapump)
+  - WHY THIS COULD FAIL: Liquidity is only $3,910; a modest sell can move the price sharply
+  - WHY THIS COULD FAIL: Pair is only 1.1 days old - typical meme death-rate is still high
+- NEAR feels `AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump` score=40 [Fomo](https://fomo.family/tokens/solana/AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 25.0% of supply
+  - WHY THIS COULD FAIL: Already up 499% in 24h - late entry risk even if under the blowoff cap
+- NEAR ARIA `D5xWs14YD9fjsRNx7qQ58s4EGAQimPxAg9TrGPqfvdwt` score=43 [Fomo](https://fomo.family/tokens/solana/D5xWs14YD9fjsRNx7qQ58s4EGAQimPxAg9TrGPqfvdwt)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: Primary trading history is only 0.1 hours old
+- NEAR Ozzthron `E4ThPUivrLZZGYBb18kTgjZDdUbHuVgB6o5N89E4moon` score=30 [Fomo](https://fomo.family/tokens/solana/E4ThPUivrLZZGYBb18kTgjZDdUbHuVgB6o5N89E4moon)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: Primary trading history is only 0.1 hours old
 
 ## Coverage
 
