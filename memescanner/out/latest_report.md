@@ -9,25 +9,22 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 167.1s
+- Runtime: 114.24s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-13 12:27:32 HST (2026-12-13T22:27:32Z) in 167.1s
+- Fresh scan at 2026-12-14 00:10:18 HST (2026-12-14T10:10:18Z) in 114.24s
 - Window: last 3600s
-- Discovered: 214 | in scope: 88 | gated: 3 | inspected: 3
-- Passed all 3: **0** | near passes: 3 | newly flagged: 0
+- Discovered: 225 | in scope: 95 | gated: 2 | inspected: 2
+- Passed all 3: **0** | near passes: 2 | newly flagged: 0
 
-- NEAR Susanito `F8bshvkJ9zxEFwAUBPcW3NUp4zqC7XcQvtcCsB49pump` score=40 [Fomo](https://fomo.family/tokens/solana/F8bshvkJ9zxEFwAUBPcW3NUp4zqC7XcQvtcCsB49pump)
-  - WHY THIS COULD FAIL: Already up 514% in 24h - late entry risk even if under the blowoff cap
-  - WHY THIS COULD FAIL: Liquidity is only $2,980; a modest sell can move the price sharply
-- NEAR $Popen `GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump` score=46 [Fomo](https://fomo.family/tokens/solana/GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump)
-  - WHY THIS COULD FAIL: Bundle verification incomplete without RugCheck
-  - WHY THIS COULD FAIL: Already up 387% in 24h - late entry risk even if under the blowoff cap
-- NEAR KASHAL `7gbiikkQZn69ZcpLdfg6R9KbQdiy4RPTgQpUo8iBmoon` score=33 [Fomo](https://fomo.family/tokens/solana/7gbiikkQZn69ZcpLdfg6R9KbQdiy4RPTgQpUo8iBmoon)
+- NEAR $Popen `GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump` score=39 [Fomo](https://fomo.family/tokens/solana/GawkVKyEyPUzFGLXa5P2KK3cHyzsVhBzzGfspckCpump)
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 7.6% and can dump
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 32.4% of supply
+- NEAR CHROME `2fnuxcWxei6eQmEpFjwYRjGoaMam5DF2Zh7uA5xT4Y7U` score=40 [Fomo](https://fomo.family/tokens/solana/2fnuxcWxei6eQmEpFjwYRjGoaMam5DF2Zh7uA5xT4Y7U)
   - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
-  - WHY THIS COULD FAIL: Primary trading history is only 0.1 hours old
+  - WHY THIS COULD FAIL: Liquidity is only $30,146; a modest sell can move the price sharply
 
 ## Coverage
 
