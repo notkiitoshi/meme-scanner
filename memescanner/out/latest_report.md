@@ -4,27 +4,46 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 
 ## Run summary
 
-- notify_now: **false**
-- Newly flagged (instant alert): **0**
+- notify_now: **true**
+- Newly flagged (instant alert): **1**
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 90.35s
+- Runtime: 154.32s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-17 00:27:12 HST (2026-12-17T10:27:12Z) in 90.35s
+- Fresh scan at 2026-12-17 11:03:41 HST (2026-12-17T21:03:41Z) in 154.32s
 - Window: last 3600s
-- Discovered: 185 | in scope: 89 | gated: 2 | inspected: 2
-- Passed all 3: **0** | near passes: 2 | newly flagged: 0
+- Discovered: 214 | in scope: 102 | gated: 8 | inspected: 8
+- Passed all 3: **1** | near passes: 7 | newly flagged: 1
 
-- NEAR Binu `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump` score=40 [Fomo](https://fomo.family/tokens/solana/2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 24.7% of supply
-  - WHY THIS COULD FAIL: Already up 842% in 24h - late entry risk even if under the blowoff cap
-- NEAR PQS `FwGUwEKC9GpHJCUYQ89gSs3TZBTktnQd4Kb8b2PWdzth` score=34 [Fomo](https://fomo.family/tokens/solana/FwGUwEKC9GpHJCUYQ89gSs3TZBTktnQd4Kb8b2PWdzth)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 32.1% of supply
-  - WHY THIS COULD FAIL: Already up 391% in 24h - late entry risk even if under the blowoff cap
+- PASS TOYS `JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump` mcap=250381.0 liq=31550.68 [Fomo](https://fomo.family/tokens/solana/JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump) [pump.fun](https://pump.fun/coin/JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump) [DexScreener](https://dexscreener.com/solana/cnpeugas2wn9s4uvspjeoqu6ixwacqqeozxv6khddr2)
+  - WHY THIS COULD FAIL: Already up 382% in 24h - late entry risk even if under the blowoff cap
+  - WHY THIS COULD FAIL: Liquidity is only $31,551; a modest sell can move the price sharply
+  - WHY THIS COULD FAIL: Primary trading history is only 0.9 hours old
+- NEAR kit `BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump` score=40 [Fomo](https://fomo.family/tokens/solana/BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump)
+  - WHY THIS COULD FAIL: Already up 508% in 24h - late entry risk even if under the blowoff cap
+  - WHY THIS COULD FAIL: Liquidity is only $2,246; a modest sell can move the price sharply
+- NEAR GIWAdex `FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump` score=45 [Fomo](https://fomo.family/tokens/solana/FZzJ9iV7qP2X4nyCCE3oR8ay4ZzqDRsj6oyzarRjpump)
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.2% and can dump
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 25.6% of supply
+- NEAR ACTII `BVCA2Y562RRvfQSBHDVHLGvqw4cttYB8cNbapCufpump` score=37 [Fomo](https://fomo.family/tokens/solana/BVCA2Y562RRvfQSBHDVHLGvqw4cttYB8cNbapCufpump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 27.2% of supply
+  - WHY THIS COULD FAIL: Already up 520% in 24h - late entry risk even if under the blowoff cap
+- NEAR PS2FEEL `2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump` score=36 [Fomo](https://fomo.family/tokens/solana/2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 27.0% of supply
+  - WHY THIS COULD FAIL: Already up 528% in 24h - late entry risk even if under the blowoff cap
+- NEAR SAKURA `H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME` score=41 [Fomo](https://fomo.family/tokens/solana/H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME)
+  - WHY THIS COULD FAIL: Primary pool LP lock % unavailable
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+- NEAR SHROOM `E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump` score=40 [Fomo](https://fomo.family/tokens/solana/E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump)
+  - WHY THIS COULD FAIL: Primary pool LP lock % unavailable
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+- NEAR ZMODE `D678beqEqfLVkrbnVnqBmDxz1fBDgRTspNyVUG3Spump` score=35 [Fomo](https://fomo.family/tokens/solana/D678beqEqfLVkrbnVnqBmDxz1fBDgRTspNyVUG3Spump)
+  - WHY THIS COULD FAIL: Primary pool LP lock % unavailable
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
 
 ## Coverage
 
@@ -87,7 +106,27 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 
 ## Newly flagged (instant alert now)
 
-None this run.
+### TOYS - Toycoin
+
+- Mint: `JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump`
+- Market cap: $250,381
+- Liquidity: $31,551
+- 24h volume: $186,950
+- 24h change: +382.0%
+- Age: 0.9h
+- Upside score: 63/100
+- Top-10 non-LP: 0.0% | max wallet: 0.0% | insider nets: 0.0% | creator: 0.0% | LP locked: 100.0%
+- Holder source: rpc_getMultipleAccounts_on_rugcheck_top_accounts
+- Notify reason: new
+- DexScreener: https://dexscreener.com/solana/cnpeugas2wn9s4uvspjeoqu6ixwacqqeozxv6khddr2
+- Solscan: https://solscan.io/token/JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump
+- RugCheck: https://rugcheck.xyz/tokens/JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump
+
+WHY THIS COULD FAIL:
+- Already up 382% in 24h - late entry risk even if under the blowoff cap
+- Liquidity is only $31,551; a modest sell can move the price sharply
+- Primary trading history is only 0.9 hours old
+- High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump
 
 ## Already alerted (cooldown, no instant re-alert)
 
