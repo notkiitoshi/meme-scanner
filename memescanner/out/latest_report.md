@@ -9,37 +9,28 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 134.26s
+- Runtime: 113.32s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-18 14:27:19 HST (2026-12-19T00:27:19Z) in 134.26s
+- Fresh scan at 2026-12-18 19:40:02 HST (2026-12-19T05:40:02Z) in 113.32s
 - Window: last 3600s
-- Discovered: 230 | in scope: 108 | gated: 7 | inspected: 7
-- Passed all 3: **0** | near passes: 7 | newly flagged: 0
+- Discovered: 195 | in scope: 78 | gated: 4 | inspected: 4
+- Passed all 3: **0** | near passes: 4 | newly flagged: 0
 
-- NEAR Claude `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump` score=67 [Fomo](https://fomo.family/tokens/solana/ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump)
-  - WHY THIS COULD FAIL: Only 56.2% of LP is locked/burned on a liquidity-weighted basis
-  - WHY THIS COULD FAIL: Already up 335% in 24h - late entry risk even if under the blowoff cap
-- NEAR ALEX `7XhWNRUPh1NTbfsEBZBXtu9kg826xHxpLFB737hZpump` score=48 [Fomo](https://fomo.family/tokens/solana/7XhWNRUPh1NTbfsEBZBXtu9kg826xHxpLFB737hZpump)
-  - WHY THIS COULD FAIL: Insider networks still cluster ~12.5% of supply (upper bound; wallets may overlap)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 11.7% and can dump
-- NEAR Otig `7SkTNnQh9h2BrbcCh5iXU1wdeGDQnXahqY98GC9npump` score=44 [Fomo](https://fomo.family/tokens/solana/7SkTNnQh9h2BrbcCh5iXU1wdeGDQnXahqY98GC9npump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 27.1% of supply
-  - WHY THIS COULD FAIL: Already up 409% in 24h - late entry risk even if under the blowoff cap
-- NEAR KURO `31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump` score=40 [Fomo](https://fomo.family/tokens/solana/31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump)
+- NEAR KURO `31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump` score=41 [Fomo](https://fomo.family/tokens/solana/31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump)
   - WHY THIS COULD FAIL: Top-10 non-LP wallets control 18.8% of supply
-  - WHY THIS COULD FAIL: Already up 694% in 24h - late entry risk even if under the blowoff cap
-- NEAR SAKURA `H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME` score=58 [Fomo](https://fomo.family/tokens/solana/H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME)
+  - WHY THIS COULD FAIL: Already up 786% in 24h - late entry risk even if under the blowoff cap
+- NEAR Demy `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump` score=40 [Fomo](https://fomo.family/tokens/solana/2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump)
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.2% and can dump
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 28.9% of supply
+- NEAR SAKURA `H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME` score=52 [Fomo](https://fomo.family/tokens/solana/H2q4wVqhg66uMXA9JnVWnds2mRcQTfffrWeLoVeAniME)
   - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 29.9% of supply
-- NEAR Horse `B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump` score=37 [Fomo](https://fomo.family/tokens/solana/B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.0% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 27.2% of supply
-- NEAR DOOMSDAY `9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump` score=29 [Fomo](https://fomo.family/tokens/solana/9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 42.2% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 76.0% of supply
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 27.9% of supply
+- NEAR HOMERPC `19ZEasRZqV74waw7TobYCRmnS9csg2VuKTLZQkaLcfq` score=39 [Fomo](https://fomo.family/tokens/solana/19ZEasRZqV74waw7TobYCRmnS9csg2VuKTLZQkaLcfq)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: Liquidity is only $40,576; a modest sell can move the price sharply
 
 ## Coverage
 
