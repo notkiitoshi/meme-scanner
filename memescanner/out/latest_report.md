@@ -4,39 +4,40 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 
 ## Run summary
 
-- notify_now: **false**
-- Newly flagged (instant alert): **0**
+- notify_now: **true**
+- Newly flagged (instant alert): **1**
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 127.74s
+- Runtime: 142.85s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-19 10:10:20 HST (2026-12-19T20:10:20Z) in 127.74s
+- Fresh scan at 2026-12-19 13:12:33 HST (2026-12-19T23:12:33Z) in 142.85s
 - Window: last 3600s
-- Discovered: 220 | in scope: 99 | gated: 6 | inspected: 6
-- Passed all 3: **0** | near passes: 6 | newly flagged: 0
+- Discovered: 233 | in scope: 110 | gated: 6 | inspected: 6
+- Passed all 3: **1** | near passes: 5 | newly flagged: 1
 
-- NEAR pege `HaxcfFDQcpD7aVtnv8bFyR8vDPXagpLtiPpXPtp7pump` score=35 [Fomo](https://fomo.family/tokens/solana/HaxcfFDQcpD7aVtnv8bFyR8vDPXagpLtiPpXPtp7pump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 24.6% of supply
-  - WHY THIS COULD FAIL: Already up 539% in 24h - late entry risk even if under the blowoff cap
+- PASS OSTR `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump` mcap=234044.0 liq=33087.25 [Fomo](https://fomo.family/tokens/solana/5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump) [pump.fun](https://pump.fun/coin/5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump) [DexScreener](https://dexscreener.com/solana/3jkmvlkymeapxb6gs1ud5vuik3ci7pvsz5ke8zvpfsjc)
+  - WHY THIS COULD FAIL: 1 secondary pool(s) appear unlocked
+  - WHY THIS COULD FAIL: Unlocked secondary meteoraDlmm 4VqFcQpY... holds ~$2,258 and can be yanked
+  - WHY THIS COULD FAIL: Insider networks still cluster ~14.8% of supply (upper bound; wallets may overlap)
+- NEAR hamburger `6tDCWo7dKCHwfTvh8sodDcbwhUNDninpqVEJcSgjpump` score=45 [Fomo](https://fomo.family/tokens/solana/6tDCWo7dKCHwfTvh8sodDcbwhUNDninpqVEJcSgjpump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 24.8% of supply
+  - WHY THIS COULD FAIL: Already up 386% in 24h - late entry risk even if under the blowoff cap
+- NEAR DECLAUDE `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump` score=67 [Fomo](https://fomo.family/tokens/solana/EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 25.8% of supply
+  - WHY THIS COULD FAIL: Already up 938% in 24h - late entry risk even if under the blowoff cap
 - NEAR KURO `31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump` score=52 [Fomo](https://fomo.family/tokens/solana/31EYrGk4m5HXz3kP3giMr5JJrgUgzyEahJjhZkLopump)
   - WHY THIS COULD FAIL: Top-10 non-LP wallets control 18.8% of supply
-  - WHY THIS COULD FAIL: Liquidity is only $4,112; a modest sell can move the price sharply
-- NEAR Rotabo `9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump` score=39 [Fomo](https://fomo.family/tokens/solana/9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump)
+  - WHY THIS COULD FAIL: Liquidity is only $4,119; a modest sell can move the price sharply
+- NEAR Rotabo `9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump` score=40 [Fomo](https://fomo.family/tokens/solana/9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump)
   - WHY THIS COULD FAIL: A single non-LP wallet holds 20.6% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 69.7% of supply
-- NEAR FC `4F7fBLgCRedHfUfdGmuoTBjs3HcTNY7riXSto45ipump` score=34 [Fomo](https://fomo.family/tokens/solana/4F7fBLgCRedHfUfdGmuoTBjs3HcTNY7riXSto45ipump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 20.1% of supply
-  - WHY THIS COULD FAIL: Already up 621% in 24h - late entry risk even if under the blowoff cap
-- NEAR AGX `71Yh1WbFe75Pat1A2JUNLg6PtyHjvQR4HUFtPQwxNVqo` score=30 [Fomo](https://fomo.family/tokens/solana/71Yh1WbFe75Pat1A2JUNLg6PtyHjvQR4HUFtPQwxNVqo)
-  - WHY THIS COULD FAIL: Primary pool LP lock % unavailable
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 70.3% of supply
+- NEAR Baygo `HfwSFqr1CV1i44JC3Vet22jP2CR94Uab5z6jYuAkmoon` score=34 [Fomo](https://fomo.family/tokens/solana/HfwSFqr1CV1i44JC3Vet22jP2CR94Uab5z6jYuAkmoon)
   - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
-- NEAR XMASCOIN `4vsYhSymbxMJKXpaYYi8zc19mj4ZT2YfwKXL52q7pump` score=29 [Fomo](https://fomo.family/tokens/solana/4vsYhSymbxMJKXpaYYi8zc19mj4ZT2YfwKXL52q7pump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 76.0% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 76.3% of supply
+  - WHY THIS COULD FAIL: Primary trading history is only 0.1 hours old
 
 ## Coverage
 
@@ -99,7 +100,31 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 
 ## Newly flagged (instant alert now)
 
-None this run.
+### OSTR - OSTR
+
+- Mint: `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
+- Market cap: $234,044
+- Liquidity: $33,087
+- 24h volume: $680,440
+- 24h change: +776.0%
+- Age: 0.5h
+- Upside score: 68/100
+- Top-10 non-LP: 24.269% | max wallet: 5.38% | insider nets: 14.838% | creator: 0.0% | LP locked: 90.798%
+- Holder source: rpc_getMultipleAccounts_on_rugcheck_top_accounts
+- Notify reason: new
+- DexScreener: https://dexscreener.com/solana/3jkmvlkymeapxb6gs1ud5vuik3ci7pvsz5ke8zvpfsjc
+- Solscan: https://solscan.io/token/5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump
+- RugCheck: https://rugcheck.xyz/tokens/5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump
+
+WHY THIS COULD FAIL:
+- 1 secondary pool(s) appear unlocked
+- Unlocked secondary meteoraDlmm 4VqFcQpY... holds ~$2,258 and can be yanked
+- Insider networks still cluster ~14.8% of supply (upper bound; wallets may overlap)
+- A single non-LP wallet holds 5.4% and can dump
+- Top-10 non-LP wallets control 24.3% of supply
+- Already up 776% in 24h - late entry risk even if under the blowoff cap
+- Liquidity is only $33,087; a modest sell can move the price sharply
+- High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump
 
 ## Already alerted (cooldown, no instant re-alert)
 
