@@ -6785,397 +6785,66 @@
     "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium/pools?page=1&sort=h24_tx_count_desc"
   ],
   "fresh": {
-    "run_at_utc": "2026-12-26T02:09:55Z",
-    "run_at_hst": "2026-12-25 16:09:55 HST",
-    "runtime_sec": 141.98,
+    "run_at_utc": "2026-12-26T08:43:10Z",
+    "run_at_hst": "2026-12-25 22:43:10 HST",
+    "runtime_sec": 90.61,
     "window_sec": 3600,
-    "discovered": 199,
-    "in_scope": 84,
-    "market_gate_passed": 4,
-    "inspected": 4,
+    "discovered": 158,
+    "in_scope": 69,
+    "market_gate_passed": 5,
+    "inspected": 5,
     "passed_count": 0,
-    "near_pass_count": 4,
+    "near_pass_count": 5,
     "newly_flagged_count": 0,
     "already_alerted_count": 0,
     "passed": [],
     "near_passes": [
       {
-        "mint": "4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-        "symbol": "JellyStocks",
-        "name": "JellyStocks",
-        "market_cap_usd": 722572.0,
-        "liquidity_usd": 61860.87,
-        "volume_24h_usd": 709081.23,
-        "price_change_24h_pct": 1287.0,
-        "age_hours": 0.8415423991666666,
+        "mint": "3YKuPGE6GY9QBWHheBGuZqe4ChWtQEgGqsjbNQcypump",
+        "symbol": "PUMPCHAN",
+        "name": "PumpChan",
+        "market_cap_usd": 11901.35,
+        "liquidity_usd": 4469.9439,
+        "volume_24h_usd": 112176.2,
+        "price_change_24h_pct": 560.0,
+        "age_hours": 12.313187726388888,
         "passed_all_three": false,
         "notify_reason": null,
-        "upside_score": 72,
-        "upside": {
-          "passed": true,
-          "score": 72,
-          "min_score": 60,
-          "breakdown": [
-            {
-              "name": "mcap_headroom",
-              "max": 25,
-              "points": 25,
-              "why": "$722,572 is in the $500k-$5M sweet spot for 5x-10x headroom"
-            },
-            {
-              "name": "liquidity_depth",
-              "max": 15,
-              "points": 9.0,
-              "why": "liq $61,861 is modest; liq/mcap 8.6% is ok"
-            },
-            {
-              "name": "volume_velocity",
-              "max": 20,
-              "points": 14.0,
-              "why": "24h vol $709,081; vol/mcap 98.1% is active; 15334 txns"
-            },
-            {
-              "name": "buy_sell_balance",
-              "max": 15,
-              "points": 15,
-              "why": "buy ratio 69.2% (buyers in control)"
-            },
-            {
-              "name": "non_parabolic_entry",
-              "max": 15,
-              "points": 3.0,
-              "why": "+1287% in 24h is already extended; only 0.8h old"
-            },
-            {
-              "name": "socials_profile",
-              "max": 5,
-              "points": 5,
-              "why": "DexScreener socials/profile present"
-            },
-            {
-              "name": "multi_pool_traction",
-              "max": 5,
-              "points": 1,
-              "why": "Single pool only"
-            }
-          ],
-          "reason": "Upside score 72/100 with structural cap headroom",
-          "inputs": {
-            "market_cap_usd": 722572.0,
-            "liquidity_usd": 61860.87,
-            "volume_24h_usd": 709081.23,
-            "liq_mcap": 0.0856,
-            "vol_mcap": 0.9813,
-            "buy_ratio": 0.6915,
-            "txns_24h": 15334.0,
-            "price_change_24h_pct": 1287.0,
-            "age_hours": 0.84,
-            "has_socials": true,
-            "pair_count": 1
-          }
-        },
-        "bundle": {
-          "passed": false,
-          "reason": "Uniform split-wallet cluster: 15 non-LP wallets each hold ~1.48% (range 1.43-1.51%, together 22.13%) - looks like a bundled launch split",
-          "checks": [
-            {
-              "name": "rugcheck_risks",
-              "result": "pass",
-              "risk_count": 0,
-              "bundle_hits": [],
-              "mutable_metadata": false
-            },
-            {
-              "name": "rugged_flag",
-              "result": "pass",
-              "rugged": false
-            },
-            {
-              "name": "insider_network_clusters",
-              "result": "pass",
-              "network_count": 0,
-              "graph_insiders_detected": 0,
-              "large_clusters": [],
-              "huge_clusters": []
-            },
-            {
-              "name": "rpc_launch_signatures",
-              "result": "info",
-              "detail": {
-                "performed": true,
-                "target": "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM",
-                "signatures_fetched": 40,
-                "unique_slots_in_batch": 23,
-                "oldest_block_time": 1798251130,
-                "newest_block_time": 1798251137,
-                "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
-              }
-            },
-            {
-              "name": "uniform_wallet_cluster",
-              "result": "fail",
-              "cluster": {
-                "size": 15,
-                "avg_pct": 1.475,
-                "min_pct": 1.433,
-                "max_pct": 1.506,
-                "total_pct": 22.131
-              }
-            }
-          ],
-          "warnings": [],
-          "rpc_launch_check": {
-            "performed": true,
-            "target": "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM",
-            "signatures_fetched": 40,
-            "unique_slots_in_batch": 23,
-            "oldest_block_time": 1798251130,
-            "newest_block_time": 1798251137,
-            "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
-          }
-        },
-        "concentration": {
-          "passed": true,
-          "reason": "Top-10 non-LP 14.901% / max wallet 1.506% / insider nets 0.0% / creator 0.0% / LP locked 91.943%",
-          "metrics": {
-            "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
-            "holder_notes": [
-              "Live balances refreshed via RPC; the top-N set itself comes from RugCheck (a larger wallet not in that snapshot could be missed)"
-            ],
-            "top10_non_lp_pct": 14.901,
-            "max_single_non_lp_pct": 1.506,
-            "insider_network_pct": 0.0,
-            "insider_network_pct_may_overlap": true,
-            "creator_pct": 0.0,
-            "creator": "4MUizXRtKDg2cNaLnVX4pfWaqhcMiYqh4BW7Gsggjzhe",
-            "mint_authority": null,
-            "freeze_authority": null,
-            "lp_locked_pct": 91.943,
-            "primary_lp_locked_pct": 91.943,
-            "primary_pool": {
-              "pubkey": "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM",
-              "market_type": "pump_fun_amm",
-              "usd": 62167.73
-            },
-            "unlocked_secondary_pools": [],
-            "excluded_holders": [
-              {
-                "owner": "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM",
-                "pct": 4.3632,
-                "tag": "lp_market"
-              },
-              {
-                "owner": "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM",
-                "pct": 0.0001,
-                "tag": "lp_market"
-              }
-            ],
-            "wallet_holders": [
-              {
-                "address": "8UMLxuvBcwXoum5K7aCQW53gRCoDBZgDek8axae3etsx",
-                "owner": "5FcUWnCqTHVHhWq1hEpkFQMGZ68yMgNdTrBTNtaEKkP",
-                "ui_amount": 14957354.792806,
-                "pct": 1.5065,
-                "tag": null
-              },
-              {
-                "address": "FGy269mpQHpA9HCPtMa3ggvbfh8HeareWFdt26zrTnpB",
-                "owner": "G1qH4hYhLQJi4XQLZhsdCQ5QLCe4HBwrtgLRSHvxfD1H",
-                "ui_amount": 14909184.79285,
-                "pct": 1.5017,
-                "tag": null
-              },
-              {
-                "address": "FJkFojW2c7ChDyfQb7Ue6vX5zstfAcnvk6WCpxunywKV",
-                "owner": "EGFnms7H2UdyoAXrysFMu6Mxvf4bwarA7DHUqUsP8bMs",
-                "ui_amount": 14890158.523506,
-                "pct": 1.4997,
-                "tag": null
-              },
-              {
-                "address": "A6uw7ARRqd46mLEg1UGhHQvJwzu6pTNBxXqp3j2uKrjS",
-                "owner": "GxT4U3dwp4YpUxNUWeW5zcBz4y3hpJJVF5QRA5bsEcxm",
-                "ui_amount": 14883957.924743,
-                "pct": 1.4991,
-                "tag": null
-              },
-              {
-                "address": "B8zQ95RDPagGJneawdsFGd6SVwNAGTqdyKxWXxz4WnUn",
-                "owner": "szCg9cZGuKt5hcxT5YjKZpmPwkxVbv7CSQVLzyjVZhV",
-                "ui_amount": 14819907.657092,
-                "pct": 1.4927,
-                "tag": null
-              },
-              {
-                "address": "BMNQ9KUavPBNjGbtkWJL6td1iZLgtvk7BH6VTfBGHeRg",
-                "owner": "BzYNtjyBe9QHXLH5EgLwzS3PZCdfT3rbRQFt5oFQhK81",
-                "ui_amount": 14755358.494735,
-                "pct": 1.4862,
-                "tag": null
-              },
-              {
-                "address": "EZ8y4tXffDkujcNkm8pwp9YdugqGT3jcotxFrrhr8C8U",
-                "owner": "BUcSWUQzwdmWousHbnC2tWWjhvRmLhF99CCWadyvYq9A",
-                "ui_amount": 14739051.826599,
-                "pct": 1.4845,
-                "tag": null
-              },
-              {
-                "address": "9Lgc7ZBBWck41Qcvv3KDK9ks5dzpYH3AKPFkkNPYPBfY",
-                "owner": "GciJ7oLyKHRXLBHNbWrn3hunFug4DPrFe9JMUMCMhs9e",
-                "ui_amount": 14673817.011224,
-                "pct": 1.478,
-                "tag": null
-              },
-              {
-                "address": "DQ9T3W8AWqQPqBNVp8L5V5a9zfnypYQ6hhPobUnniRbz",
-                "owner": "275uvJEUiEJ7mXcdBte7BYbH9Zqa6jVutYytZsAQnY8o",
-                "ui_amount": 14665350.223144,
-                "pct": 1.4771,
-                "tag": null
-              },
-              {
-                "address": "8m5d1WTnrZ5WrP8dvWjXiJgohSrhh5FvhGAyZme16yH7",
-                "owner": "9caK87HzJhHP4KaYMb7VSPnmRCkkWdVLSNWJ63ubXNVt",
-                "ui_amount": 14646323.999831,
-                "pct": 1.4752,
-                "tag": null
-              },
-              {
-                "address": "G6MQjVcmUGmCitBGtphRKYeW2rg8EYK5DTsdChVd9tmk",
-                "owner": "H6zH5P3PS7uNTDUYLKRk4DMJae3ogXzSenyTSpHtiHsG",
-                "ui_amount": 14610130.638627,
-                "pct": 1.4715,
-                "tag": null
-              },
-              {
-                "address": "3eQtfXfWhcB3K2Atm2qHRCqVmmbKDLwi5Yesd5StKGZN",
-                "owner": "WqvRjbZi3cfZXNaxW777mwEhtgGinkNyANKyYQwyhiv",
-                "ui_amount": 14415975.018517,
-                "pct": 1.452,
-                "tag": null
-              },
-              {
-                "address": "AAibAFzEtabQsu3GsdeF4u7hjwjo8x7yDYDJzCd8EUhr",
-                "owner": "9wjxpBuhKVWYARZeT7ShcmrKADpX8z7hRJT8nKrJMXP1",
-                "ui_amount": 14299785.657615,
-                "pct": 1.4403,
-                "tag": null
-              },
-              {
-                "address": "Di1uNsQ9aFafe8MxiFeLq7BKvbSXwps1Lgr7ZKPDP8Xc",
-                "owner": "74mLvsBZc7NethR71hwsbx6tjBQUEQBPxWQir4PStnh9",
-                "ui_amount": 14232942.905029,
-                "pct": 1.4335,
-                "tag": null
-              },
-              {
-                "address": "GEC5yYnsD3BHMUmDdgixE7Vyn9nz2ZyycTptKm5bbjeU",
-                "owner": "6F3xZvFvACXAq5ZvUXMo9f7Q3cVat5FrRnqpXWFA1LgL",
-                "ui_amount": 14228873.362893,
-                "pct": 1.4331,
-                "tag": null
-              }
-            ],
-            "total_holders": 3409,
-            "insider_network_pct_raw": 0.0,
-            "insider_network_count": 0,
-            "graph_insiders_detected": 0,
-            "lp_locked_pct_rugcheck_summary": 91.94289424510205,
-            "market_count": 1
-          },
-          "warnings": []
-        },
-        "failed_criteria": [
-          {
-            "criterion": 1,
-            "name": "bundle",
-            "reason": "Uniform split-wallet cluster: 15 non-LP wallets each hold ~1.48% (range 1.43-1.51%, together 22.13%) - looks like a bundled launch split"
-          }
-        ],
-        "why_this_could_fail": [
-          "Already up 1287% in 24h - late entry risk even if under the blowoff cap",
-          "Liquidity is only $61,861; a modest sell can move the price sharply",
-          "Primary trading history is only 0.8 hours old",
-          "High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump"
-        ],
-        "links": {
-          "dexscreener": "https://dexscreener.com/solana/9jvscmpu81txq2vqvusjh9p375i4sehpg6c46yjzq9cm",
-          "solscan": "https://solscan.io/token/4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-          "rugcheck": "https://rugcheck.xyz/tokens/4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-          "pumpfun": "https://pump.fun/coin/4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump",
-          "fomo": "https://fomo.family/tokens/solana/4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump"
-        },
-        "sources": [
-          "dex_profiles_latest",
-          "dex_boosts_latest",
-          "dex_boosts_top",
-          "rpc_bonding_curve"
-        ],
-        "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
-        "top10_non_lp_pct": 14.901,
-        "max_single_non_lp_pct": 1.506,
-        "insider_network_pct": 0.0,
-        "creator_pct": 0.0,
-        "lp_locked_pct": 91.943,
-        "primary_lp_locked_pct": 91.943,
-        "graduated": true,
-        "venue": null,
-        "liveness": null,
-        "launchpad": "pumpfun",
-        "fomopad_registered": null,
-        "fresh_pair": true,
-        "fresh_graduation": true,
-        "near_graduation": false,
-        "graduation_progress_pct": 100.0,
-        "price_usd": 0.0007225
-      },
-      {
-        "mint": "uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump",
-        "symbol": "ratio",
-        "name": "ratio",
-        "market_cap_usd": 18390.59,
-        "liquidity_usd": 5062.4271,
-        "volume_24h_usd": 120133.73,
-        "price_change_24h_pct": 907.0,
-        "age_hours": 3.2223757494444443,
-        "passed_all_three": false,
-        "notify_reason": null,
-        "upside_score": 43,
+        "upside_score": 44,
         "upside": {
           "passed": false,
-          "score": 43,
+          "score": 44,
           "min_score": 60,
           "breakdown": [
             {
               "name": "mcap_headroom",
               "max": 25,
               "points": 0,
-              "why": "$18,391 is outside the 5x-10x band"
+              "why": "$11,901 is outside the 5x-10x band"
             },
             {
               "name": "liquidity_depth",
               "max": 15,
               "points": 7.0,
-              "why": "liq $5,062 is below the floor; liq/mcap 27.5% is healthy"
+              "why": "liq $4,470 is below the floor; liq/mcap 37.6% is healthy"
             },
             {
               "name": "volume_velocity",
               "max": 20,
               "points": 12.0,
-              "why": "24h vol $120,134; vol/mcap 6.5x is very active; 3410 txns"
+              "why": "24h vol $112,176; vol/mcap 9.4x is very active; 4144 txns"
             },
             {
               "name": "buy_sell_balance",
               "max": 15,
               "points": 15,
-              "why": "buy ratio 58.1% (buyers in control)"
+              "why": "buy ratio 57.8% (buyers in control)"
             },
             {
               "name": "non_parabolic_entry",
               "max": 15,
-              "points": 3.0,
-              "why": "+907% in 24h is already extended; only 3.2h old"
+              "points": 4.0,
+              "why": "+560% in 24h is already extended; 12.3h old (young)"
             },
             {
               "name": "socials_profile",
@@ -7190,17 +6859,17 @@
               "why": "Single pool only"
             }
           ],
-          "reason": "Liquidity $5,062 below $30,000; Upside score 43/100 below 60",
+          "reason": "Liquidity $4,470 below $30,000; Upside score 44/100 below 60",
           "inputs": {
-            "market_cap_usd": 18390.59,
-            "liquidity_usd": 5062.4271,
-            "volume_24h_usd": 120133.73,
-            "liq_mcap": 0.2753,
-            "vol_mcap": 6.5323,
-            "buy_ratio": 0.5806,
-            "txns_24h": 3410.0,
-            "price_change_24h_pct": 907.0,
-            "age_hours": 3.22,
+            "market_cap_usd": 11901.35,
+            "liquidity_usd": 4469.9439,
+            "volume_24h_usd": 112176.2,
+            "liq_mcap": 0.3756,
+            "vol_mcap": 9.4255,
+            "buy_ratio": 0.5784,
+            "txns_24h": 4144.0,
+            "price_change_24h_pct": 560.0,
+            "age_hours": 12.31,
             "has_socials": true,
             "pair_count": 1
           }
@@ -7224,8 +6893,8 @@
             {
               "name": "insider_network_clusters",
               "result": "pass",
-              "network_count": 0,
-              "graph_insiders_detected": 0,
+              "network_count": 1,
+              "graph_insiders_detected": 4,
               "large_clusters": [],
               "huge_clusters": []
             },
@@ -7234,11 +6903,11 @@
               "result": "info",
               "detail": {
                 "performed": true,
-                "target": "CJj8qQimqzTt26237uhuJgy6LBheUwbaSxnGfptLhcej",
+                "target": "47kJdUHDZGq5GwhiKJmvywBEPESqnc6DxdBk1AqqRRuQ",
                 "signatures_fetched": 40,
-                "unique_slots_in_batch": 4,
-                "oldest_block_time": 1798251136,
-                "newest_block_time": 1798251136,
+                "unique_slots_in_batch": 27,
+                "oldest_block_time": 1798274017,
+                "newest_block_time": 1798274674,
                 "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
               }
             }
@@ -7246,159 +6915,159 @@
           "warnings": [],
           "rpc_launch_check": {
             "performed": true,
-            "target": "CJj8qQimqzTt26237uhuJgy6LBheUwbaSxnGfptLhcej",
+            "target": "47kJdUHDZGq5GwhiKJmvywBEPESqnc6DxdBk1AqqRRuQ",
             "signatures_fetched": 40,
-            "unique_slots_in_batch": 4,
-            "oldest_block_time": 1798251136,
-            "newest_block_time": 1798251136,
+            "unique_slots_in_batch": 27,
+            "oldest_block_time": 1798274017,
+            "newest_block_time": 1798274674,
             "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
           }
         },
         "concentration": {
           "passed": false,
-          "reason": "Top-10 non-LP wallets hold 31.04% (max 25%)",
+          "reason": "Top-10 non-LP wallets hold 29.04% (max 25%)",
           "metrics": {
             "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
             "holder_notes": [
               "RPC getTokenLargestAccounts returned 429 (method rate-limited on this public endpoint)",
-              "Live RPC returned empty account for BoCZAqDpueqKYgYth4XFkV1X2jKx1dYxbRaSMguYLFjJ",
-              "Live RPC returned empty account for CJj8qQimqzTt26237uhuJgy6LBheUwbaSxnGfptLhcej",
+              "Live RPC returned empty account for F6UoKgdVkyh2B5qDssEnbGKnRqxnujDRX8Wfhbkzm5z",
+              "Live RPC returned empty account for 47kJdUHDZGq5GwhiKJmvywBEPESqnc6DxdBk1AqqRRuQ",
               "Live balances refreshed via RPC; the top-N set itself comes from RugCheck (a larger wallet not in that snapshot could be missed)"
             ],
-            "top10_non_lp_pct": 31.042,
-            "max_single_non_lp_pct": 3.976,
-            "insider_network_pct": 0.0,
+            "top10_non_lp_pct": 29.041,
+            "max_single_non_lp_pct": 3.435,
+            "insider_network_pct": 1.848,
             "insider_network_pct_may_overlap": true,
-            "creator_pct": 0.0,
-            "creator": "7EtqS7Xj4K12cY72qsUpqzuhMgtNYkMVhA4jUKmxNeGr",
+            "creator_pct": 0.281,
+            "creator": "G3pHLqV1ciiRrDYxd9TwX2DoZjsZMfkFP1fGz1FXhi65",
             "mint_authority": null,
             "freeze_authority": null,
             "lp_locked_pct": 100.0,
             "primary_lp_locked_pct": 100.0,
             "primary_pool": {
-              "pubkey": "CJj8qQimqzTt26237uhuJgy6LBheUwbaSxnGfptLhcej",
+              "pubkey": "47kJdUHDZGq5GwhiKJmvywBEPESqnc6DxdBk1AqqRRuQ",
               "market_type": "pump_fun",
-              "usd": 5061.07
+              "usd": 4462.23
             },
             "unlocked_secondary_pools": [],
             "excluded_holders": [
               {
-                "owner": "CJj8qQimqzTt26237uhuJgy6LBheUwbaSxnGfptLhcej",
-                "pct": 28.9335,
+                "owner": "47kJdUHDZGq5GwhiKJmvywBEPESqnc6DxdBk1AqqRRuQ",
+                "pct": 32.691,
                 "tag": "lp_market"
               }
             ],
             "wallet_holders": [
               {
-                "address": "Gpn7N1n7Z2chwMtZBghHoHSbc7oWBzVRrhAyrrWb9xp8",
-                "owner": "9PfPMjRqWUysdqNv6Rp7d4o6Nsp1G1cNRWguogwCQMtU",
-                "ui_amount": 37969026.701117,
-                "pct": 3.9763,
+                "address": "G4Gdqkzz8fQad5Gq9L9rNnapHH1wPU3VxC4v3rLJoJVB",
+                "owner": "753dMLvTjrKYiaRaCP5i27JH2wPCbNYSxCAKANwxvmPx",
+                "ui_amount": 34352425.074795,
+                "pct": 3.4352,
                 "tag": null
               },
               {
-                "address": "24mphrME23Q1pg4cY6ii6UedMBQmfYzh21joQoeH7FBh",
-                "owner": "24mphrME23Q1pg4cY6ii6UedMBQmfYzh21joQoeH7FBh",
-                "ui_amount": 34029057.798104,
-                "pct": 3.5637,
+                "address": "5FhdHchNCRP3N9vER26hwkRwnQWm4ZHFZXHwGcKj1FCW",
+                "owner": "GMW2o574kqbGzrg6dhEWHt1CvYFM4GwiUFDczeXWP7y2",
+                "ui_amount": 32733999.337522,
+                "pct": 3.2734,
                 "tag": null
               },
               {
-                "address": "6928awGzMebpLAgkCVHw7geCpPzz5jKTQ2EY6sfR7Mfb",
-                "owner": "3QXGszKsHsPcAToqPKcoyKng4Fknn2f8PRkHA689pBkb",
-                "ui_amount": 33795045.368204,
-                "pct": 3.5392,
+                "address": "BSjLAp9oZ4vGdteGPigQjj7FLZaHhpWo3nRRKyv4BeN1",
+                "owner": "AcKpsk3AKJR8YiTrHr2XCFZ2WV8gcM3zjgcr4P1MjHD1",
+                "ui_amount": 32620220.782789,
+                "pct": 3.262,
                 "tag": null
               },
               {
-                "address": "DLLYkQmb4QXgHDByHgRzyBrxp8rDB3ycfRdfvpjfW3Am",
-                "owner": "7eLkjo1MYVfNQsyVKbNzGMkph6uaoc3H1DMhZWEBkgCy",
-                "ui_amount": 33048746.179551,
-                "pct": 3.461,
+                "address": "DoVZ3gE4aot92AA9uTV9ggPrBBsRSecsb6mW7PDakZo2",
+                "owner": "BvfBzvANqz2g92yrdHRSucpmk3bTsn4C9bepeoo7wo18",
+                "ui_amount": 32076237.738753,
+                "pct": 3.2076,
                 "tag": null
               },
               {
-                "address": "HkPdbyUSCAsv2XKCKgHiXRD93qad8S5b56FsVY8Hd1Md",
-                "owner": "BCWvAox5zaVXDSShJdaqDeSg2tzweEbrErT2SqQSnNum",
-                "ui_amount": 31205134.477144,
-                "pct": 3.268,
+                "address": "2zCwxaEtNgpgE7cXFzAjKniJzL2TGWLxtYvTrU9Td3u4",
+                "owner": "9hG3dU96a8RPzxuD52atJ1QG8g633BBu5MP71Eo9fyhM",
+                "ui_amount": 30184101.607028,
+                "pct": 3.0184,
                 "tag": null
               },
               {
-                "address": "77a9P2KWTu2A2eTqnmDeXbrGuQQNNZME1Nc7CVBhtr1w",
-                "owner": "HJvA1AuetuTPYdeEqntxroXWjw8iTBwx1Ly5w6UsJxXp",
-                "ui_amount": 28697017.334087,
-                "pct": 3.0053,
+                "address": "HoAve15FwBoWDNoc8CHZ2zB2uPYGYJ7hTGKtygjG7Bt3",
+                "owner": "HoAve15FwBoWDNoc8CHZ2zB2uPYGYJ7hTGKtygjG7Bt3",
+                "ui_amount": 29850746.276458,
+                "pct": 2.9851,
                 "tag": null
               },
               {
-                "address": "BGJ1FYjQ7zCysSgkYgnysUbNZ5A4kjM3Um3KP8SwYx34",
-                "owner": "CaaEoz18xT7mNjQsPuB57FLBsez5v9TFTCBCdPGEKScQ",
-                "ui_amount": 26855276.345221,
-                "pct": 2.8124,
+                "address": "EtGL5FuiyqQtFfPHBMkST4TZqZosQas2DwrD1DMbLT4e",
+                "owner": "D1j1XhsdTQ61oTvzEq1aEh4yevAQJ4pvUMttAt85Q51Y",
+                "ui_amount": 27257592.270869,
+                "pct": 2.7258,
                 "tag": null
               },
               {
-                "address": "98VqLBeXjcnFd5cejgA4WrT26nFUZXtNemLVgcm8tASi",
-                "owner": "E9gPrC7XTAjPgKCnaiCL29ne2wkDFS5buzHvYWqYkZka",
-                "ui_amount": 25721851.351625,
-                "pct": 2.6937,
+                "address": "4pPhgLbd4tgy8ywPxyv4b2cwdDSFDqMf8bbAf9VPdahe",
+                "owner": "C133QmcxEqB3yHxnL7Comdhi1ZSwgvntXGMPGTYndwSf",
+                "ui_amount": 25493935.337955,
+                "pct": 2.5494,
                 "tag": null
               },
               {
-                "address": "91w3RwF34gFvyxoVniPykkJp2zFFFQJAmXjdFd3dB4h5",
-                "owner": "7HnuxRobHVtzeYshPmby5WqEtgdZpmhnkyAj81iLdnFU",
-                "ui_amount": 22816183.847648,
-                "pct": 2.3894,
+                "address": "6G7qE2sCkQDiLVZonav9wfLhij1hXsQ8WqpgQnVU11i1",
+                "owner": "H2pZNSNCe43WXFRXJYpQQRG6Kf5JbhXMAdKTjbVMXaZr",
+                "ui_amount": 24843404.011084,
+                "pct": 2.4843,
                 "tag": null
               },
               {
-                "address": "8iKkwdx66QMuL9P4in3ZuJWaDKKqoAKiNJxyvXDR89Tu",
-                "owner": "9ogeCJhwdQ3hLbhSqTterv5nWeetnu9Z2LxjWuN6krhq",
-                "ui_amount": 22275231.940756,
-                "pct": 2.3328,
+                "address": "AmvUuyJWegKKE249mXKyDEByAHyLCLvg7dH2nuSahzuf",
+                "owner": "8Aq4qADjNNMjuhvDDXhc9DretzfYW6xnmZUeW77933hV",
+                "ui_amount": 21000000.0,
+                "pct": 2.1,
                 "tag": null
               },
               {
-                "address": "wMxhMZENPRJ4V4PnmKVxhboRx8THmFxs4Z3r5LJqTQd",
-                "owner": "4GomWBX8YE1YYJA38xdbMVTB1gxTX2zweUeAJjaBQ1pk",
-                "ui_amount": 20686221.026262,
-                "pct": 2.1664,
+                "address": "Hj7hnJdVi3t4C7R4aUNYUawUNrSwGXp35xQRQis239wL",
+                "owner": "CBAmNDvVFoHoopRqfbMmjaBPdQHAk2YQMFeW5a3XLjXf",
+                "ui_amount": 16903749.41569,
+                "pct": 1.6904,
                 "tag": null
               },
               {
-                "address": "HjiwpLCywVko5bUBzRVmjdQ5FBiyqQ8NQchGioGNbVeA",
-                "owner": "8ykxmsjnSV1idhFJy2WTt7dHYyeXTjSkMtX6Qjz4WKHs",
-                "ui_amount": 20172137.939862,
-                "pct": 2.1125,
+                "address": "HLiobhAxz9bFjRECDjUWzmHfdfFN79SSBU25bxBKSfun",
+                "owner": "GygYhkRG13dgoBbTu4VY8UmEGhvuANsN1KH4cPwQ2j7m",
+                "ui_amount": 13845287.767982,
+                "pct": 1.3845,
                 "tag": null
               },
               {
-                "address": "CRYTZQbaCz7Ts7zQSKKShVPWyeVLS42izN37fnudEcKi",
-                "owner": "7wVoo2tRwPUpP4Wbzu6kMXTDeB5uevt47YSdBZkWpDgs",
-                "ui_amount": 19849949.482199,
-                "pct": 2.0788,
+                "address": "ARhxz9qWgvpZgQQPeSETACi6HQdTEBWSWgd7VpA57AwT",
+                "owner": "FsF8mo1SK9LuEh5zLiEjMnndpRTbef2MckoEsQ7SNQ21",
+                "ui_amount": 12535671.887373,
+                "pct": 1.2536,
                 "tag": null
               },
               {
-                "address": "CfrMu4wgtLwPtQSq81mJ5T8EsdgeAYyjUKBPzVzEEK59",
-                "owner": "5c2kRpZGehQimwbVmf5MaU8zdH7UPFVf9gUi8W6EDvKV",
-                "ui_amount": 17140903.142649,
-                "pct": 1.7951,
+                "address": "89R1oJ5rdDETZUAzLH9px8pZRyT2Q9aGDqhNrhoGREkQ",
+                "owner": "DQgod8YKHSiDbH1Nba9tasVtVp1zs8xaiaeizLquWr7N",
+                "ui_amount": 12527553.715254,
+                "pct": 1.2528,
                 "tag": null
               },
               {
-                "address": "9v3fKeFaqrcq865ViumgjzfJm6dabkRbQn6QJhxoYG3B",
-                "owner": "HbVRpuy2rPaKbNDfGX7PW8HxcTN8UnknHDgmJnr94Efm",
-                "ui_amount": 15968108.174784,
-                "pct": 1.6723,
+                "address": "3x3Mb2hHsuCNJjJFvvrkHA7y37vS6D6pfCqTadsewDyS",
+                "owner": "9QHyKup4xihCgRbZRbxX7aAheHDdxFCs9n6uyKWk2CVK",
+                "ui_amount": 12387902.506802,
+                "pct": 1.2388,
                 "tag": null
               }
             ],
-            "total_holders": 552,
-            "insider_network_pct_raw": 0.0,
-            "insider_network_count": 0,
-            "graph_insiders_detected": 0,
+            "total_holders": 596,
+            "insider_network_pct_raw": 1.848,
+            "insider_network_count": 1,
+            "graph_insiders_detected": 4,
             "lp_locked_pct_rugcheck_summary": 100.0,
             "market_count": 1
           },
@@ -7408,38 +7077,37 @@
           {
             "criterion": 2,
             "name": "insider_concentration",
-            "reason": "Top-10 non-LP wallets hold 31.04% (max 25%)"
+            "reason": "Top-10 non-LP wallets hold 29.04% (max 25%)"
           },
           {
             "criterion": 3,
             "name": "upside_5x_10x",
-            "reason": "Liquidity $5,062 below $30,000; Upside score 43/100 below 60"
+            "reason": "Liquidity $4,470 below $30,000; Upside score 44/100 below 60"
           }
         ],
         "why_this_could_fail": [
-          "Top-10 non-LP wallets control 31.0% of supply",
-          "Already up 907% in 24h - late entry risk even if under the blowoff cap",
-          "Liquidity is only $5,062; a modest sell can move the price sharply",
-          "Primary trading history is only 3.2 hours old",
+          "Top-10 non-LP wallets control 29.0% of supply",
+          "Already up 560% in 24h - late entry risk even if under the blowoff cap",
+          "Liquidity is only $4,470; a modest sell can move the price sharply",
+          "Primary trading history is only 12.3 hours old",
           "High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump"
         ],
         "links": {
-          "dexscreener": "https://dexscreener.com/solana/cjj8qqimqztt26237uhujgy6lbheuwbasxngfptlhcej",
-          "solscan": "https://solscan.io/token/uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump",
-          "rugcheck": "https://rugcheck.xyz/tokens/uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump",
-          "pumpfun": "https://pump.fun/coin/uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump",
-          "fomo": "https://fomo.family/tokens/solana/uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump"
+          "dexscreener": "https://dexscreener.com/solana/47kjduhdzgq5gwhikjmvywbepesqnc6dxdbk1aqqrruq",
+          "solscan": "https://solscan.io/token/3YKuPGE6GY9QBWHheBGuZqe4ChWtQEgGqsjbNQcypump",
+          "rugcheck": "https://rugcheck.xyz/tokens/3YKuPGE6GY9QBWHheBGuZqe4ChWtQEgGqsjbNQcypump",
+          "pumpfun": "https://pump.fun/coin/3YKuPGE6GY9QBWHheBGuZqe4ChWtQEgGqsjbNQcypump",
+          "fomo": "https://fomo.family/tokens/solana/3YKuPGE6GY9QBWHheBGuZqe4ChWtQEgGqsjbNQcypump"
         },
         "sources": [
-          "dex_profiles_latest",
           "gt_pumpfun_pools",
           "rpc_bonding_curve"
         ],
         "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
-        "top10_non_lp_pct": 31.042,
-        "max_single_non_lp_pct": 3.976,
-        "insider_network_pct": 0.0,
-        "creator_pct": 0.0,
+        "top10_non_lp_pct": 29.041,
+        "max_single_non_lp_pct": 3.435,
+        "insider_network_pct": 1.848,
+        "creator_pct": 0.281,
         "lp_locked_pct": 100.0,
         "primary_lp_locked_pct": 100.0,
         "graduated": false,
@@ -7450,55 +7118,55 @@
         "fresh_pair": false,
         "fresh_graduation": false,
         "near_graduation": true,
-        "graduation_progress_pct": 118.59,
-        "price_usd": 1.839e-05
+        "graduation_progress_pct": 91.81,
+        "price_usd": 1.19e-05
       },
       {
-        "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
-        "symbol": "PRIME",
-        "name": "PRIME",
-        "market_cap_usd": 15913.52,
-        "liquidity_usd": 3756.3875761988,
-        "volume_24h_usd": 5720.38,
-        "price_change_24h_pct": 11.05,
-        "age_hours": 122.68932018722222,
+        "mint": "G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump",
+        "symbol": "Fuku ",
+        "name": "Fuku chan",
+        "market_cap_usd": 17408.45,
+        "liquidity_usd": 3993.4052193092402,
+        "volume_24h_usd": 84903.69,
+        "price_change_24h_pct": 847.0,
+        "age_hours": null,
         "passed_all_three": false,
         "notify_reason": null,
-        "upside_score": 46,
+        "upside_score": 40,
         "upside": {
           "passed": false,
-          "score": 46,
+          "score": 40,
           "min_score": 60,
           "breakdown": [
             {
               "name": "mcap_headroom",
               "max": 25,
               "points": 0,
-              "why": "$15,914 is outside the 5x-10x band"
+              "why": "$17,408 is outside the 5x-10x band"
             },
             {
               "name": "liquidity_depth",
               "max": 15,
               "points": 7.0,
-              "why": "liq $3,756 is below the floor; liq/mcap 23.6% is healthy"
+              "why": "liq $3,993 is below the floor; liq/mcap 22.9% is healthy"
             },
             {
               "name": "volume_velocity",
               "max": 20,
-              "points": 3.0,
-              "why": "24h vol $5,720 is light; vol/mcap 35.9% meets the floor"
+              "points": 9.0,
+              "why": "24h vol $84,904 is light; vol/mcap 4.9x is very active; 2470 txns"
             },
             {
               "name": "buy_sell_balance",
               "max": 15,
               "points": 15,
-              "why": "buy ratio 64.4% (buyers in control)"
+              "why": "buy ratio 61.3% (buyers in control)"
             },
             {
               "name": "non_parabolic_entry",
               "max": 15,
-              "points": 15,
-              "why": "24h change +11% is a non-parabolic entry; 122.7h old (established enough to not be a brand-new launch)"
+              "points": 3.0,
+              "why": "+847% in 24h is already extended; pair age unknown"
             },
             {
               "name": "socials_profile",
@@ -7513,17 +7181,962 @@
               "why": "Single pool only"
             }
           ],
-          "reason": "Liquidity $3,756 below $30,000; Upside score 46/100 below 60",
+          "reason": "Liquidity $3,993 below $30,000; Pair age unknown; Upside score 40/100 below 60",
           "inputs": {
-            "market_cap_usd": 15913.52,
-            "liquidity_usd": 3756.3875761988,
-            "volume_24h_usd": 5720.38,
-            "liq_mcap": 0.2361,
-            "vol_mcap": 0.3595,
-            "buy_ratio": 0.644,
-            "txns_24h": 191.0,
-            "price_change_24h_pct": 11.05,
-            "age_hours": 122.69,
+            "market_cap_usd": 17408.45,
+            "liquidity_usd": 3993.4052193092402,
+            "volume_24h_usd": 84903.69,
+            "liq_mcap": 0.2294,
+            "vol_mcap": 4.8772,
+            "buy_ratio": 0.6134,
+            "txns_24h": 2470.0,
+            "price_change_24h_pct": 847.0,
+            "age_hours": null,
+            "has_socials": true,
+            "pair_count": 1
+          }
+        },
+        "bundle": {
+          "passed": true,
+          "reason": "No bundled-supply, sniper, copycat, or large coordinated-cluster flags",
+          "checks": [
+            {
+              "name": "rugcheck_risks",
+              "result": "pass",
+              "risk_count": 0,
+              "bundle_hits": [],
+              "mutable_metadata": false
+            },
+            {
+              "name": "rugged_flag",
+              "result": "pass",
+              "rugged": false
+            },
+            {
+              "name": "insider_network_clusters",
+              "result": "pass",
+              "network_count": 1,
+              "graph_insiders_detected": 5,
+              "large_clusters": [],
+              "huge_clusters": []
+            }
+          ],
+          "warnings": [],
+          "rpc_launch_check": {
+            "performed": false,
+            "reason": "no RPC or unknown pair age"
+          }
+        },
+        "concentration": {
+          "passed": false,
+          "reason": "Top-10 non-LP wallets hold 30.50% (max 25%)",
+          "metrics": {
+            "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
+            "holder_notes": [
+              "Live RPC returned empty account for 3SdyvyGiidDZBaWFrBwXnz2Y48jnYgbxbEtxost4aSRE",
+              "Live balances refreshed via RPC; the top-N set itself comes from RugCheck (a larger wallet not in that snapshot could be missed)"
+            ],
+            "top10_non_lp_pct": 30.502,
+            "max_single_non_lp_pct": 3.816,
+            "insider_network_pct": 2.771,
+            "insider_network_pct_may_overlap": true,
+            "creator_pct": 0.0,
+            "creator": "F7kXDKyGgu9tq8NLcRnFLJa9yxCLdQmNx94u46KsGisZ",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "lp_locked_pct": 100.0,
+            "primary_lp_locked_pct": 100.0,
+            "primary_pool": {
+              "pubkey": "3SdyvyGiidDZBaWFrBwXnz2Y48jnYgbxbEtxost4aSRE",
+              "market_type": "pump_fun",
+              "usd": 4912.87
+            },
+            "unlocked_secondary_pools": [],
+            "excluded_holders": [
+              {
+                "owner": "3SdyvyGiidDZBaWFrBwXnz2Y48jnYgbxbEtxost4aSRE",
+                "pct": 25.9919,
+                "tag": "lp_market"
+              }
+            ],
+            "wallet_holders": [
+              {
+                "address": "6wPqb8mJx1ZbnEMrEFPE23uKLKAibAgDmpa1sc5UwPLh",
+                "owner": "3mRLsNTQhVNGwZnbkXziWY3F654GSZbgJQ7uUu8xdmDd",
+                "ui_amount": 38162021.933718,
+                "pct": 3.8162,
+                "tag": null
+              },
+              {
+                "address": "DbfMcnjs4JjahkCyjH3rAD4qSxSFvqYwzvSf2oXf6ovm",
+                "owner": "ASUR6PBEois73CbuxjQ5k6zNnud1fmoZoUo6oF3TM5Rj",
+                "ui_amount": 37535534.415826,
+                "pct": 3.7536,
+                "tag": null
+              },
+              {
+                "address": "7oaTr2nPQ4R4pgZrTvrq4cBXkN5vM2TqgKQ8ahCuXCnR",
+                "owner": "B1u6oaywQaDqE9P6niw6Y75is9DgWYpt3Q8oRcrdtiqs",
+                "ui_amount": 35559780.18166,
+                "pct": 3.556,
+                "tag": null
+              },
+              {
+                "address": "3beE2GqsnUMrfevAoR4a5BvKLvGf34TVMs6QRuAAHAfS",
+                "owner": "JCBEh86mfqMfgnpjnyaL8wuKD9exagKJUJdvumheyth",
+                "ui_amount": 35520562.395713,
+                "pct": 3.5521,
+                "tag": null
+              },
+              {
+                "address": "JBefNu8RMstZz1fi82b6THqJ2LmSNypy6y17ftmanYnA",
+                "owner": "6kAbvyxZfSE1pkMcBaFZz3jFoGXh3D2dVD4qWtDCfjU5",
+                "ui_amount": 30799385.490047,
+                "pct": 3.0799,
+                "tag": null
+              },
+              {
+                "address": "6JJkGeExsngmBekQvVWgNEUwW4zgeQGLZzuygM8zY4j2",
+                "owner": "FccrsLNHwpJCvgtgPBv5WP8KGeXCkGXANkj3LduvFz87",
+                "ui_amount": 29627423.50899,
+                "pct": 2.9627,
+                "tag": null
+              },
+              {
+                "address": "GPYY8PkAwDtxkD2HKbBpR8RADCYKdBWydo1Z1C2q19ks",
+                "owner": "9xCbBSFdXehm3qQti2qQ7uEaidZwJvgmULmiMLojCm3v",
+                "ui_amount": 25986277.393952,
+                "pct": 2.5986,
+                "tag": null
+              },
+              {
+                "address": "8JNch4LjHN8Bb2SLnKTFHXGeVF1SxnjYgchgfXAN2P66",
+                "owner": "FULg46Te4AM7ha5xHGtD49zzjzWFaGZdqfhC6EWC4VD5",
+                "ui_amount": 24517703.304317,
+                "pct": 2.4518,
+                "tag": null
+              },
+              {
+                "address": "8RfoNvCZYGnPHeRTYmNviT5LJNnX3y7F4TLYC8eLVW8U",
+                "owner": "Et5wKoiNedARGrZeVhPpVGg1BYH61nukysmMYwVEfeas",
+                "ui_amount": 24230855.613324,
+                "pct": 2.4231,
+                "tag": null
+              },
+              {
+                "address": "UX6rAvEnjsuHA17XXea8CgMuUpYHTaz4W6NsXUmqWut",
+                "owner": "EffBx52NfGHTfv6LypC5g1khsVoSWJXErs9nzNWQsECu",
+                "ui_amount": 23075117.372024,
+                "pct": 2.3075,
+                "tag": null
+              },
+              {
+                "address": "FM3bNiZb9BiKUeL8MXt8g378D9H4okJEksfkTf5qrBDQ",
+                "owner": "D9orvgvgxTxv1nuNE7aLcrLVS9TT9WPh4fq8owMbUsw2",
+                "ui_amount": 22990128.617707,
+                "pct": 2.299,
+                "tag": null
+              },
+              {
+                "address": "E7aczd5BSLwovjEvRpMGqocfcKqaSfQNa2JeVJvkAYF6",
+                "owner": "DZt8Koy2o8kKbMfXvjDYnu8yJsFhto4TBEfVqGGTpE4b",
+                "ui_amount": 21538271.820544,
+                "pct": 2.1538,
+                "tag": null
+              },
+              {
+                "address": "3wam276VNDsonE81eN9h3JZYC6pn77aCporMg7DCKQfq",
+                "owner": "J8EeTKVmikaDWJhwkvfLkfAayh6osQdaqMbfJnKkEPPo",
+                "ui_amount": 20445708.825692,
+                "pct": 2.0446,
+                "tag": null
+              },
+              {
+                "address": "3RoeQagM5erUJwrkXPjfkLwVA2we274miqercMDWo7e6",
+                "owner": "D8T66UmGWwDCf9xFvsrQFWaN3xHMcveXbBwspChUTziP",
+                "ui_amount": 19662950.168341,
+                "pct": 1.9663,
+                "tag": null
+              },
+              {
+                "address": "Fm7ofaXY1NkPxbijyJxSKVhHu6vJTwRVBvdqVMgvDPXb",
+                "owner": "5T229oePmJGE5Cefys8jE9Jq8C7qfGNNWy3RVA7SmwEP",
+                "ui_amount": 19503711.693669,
+                "pct": 1.9504,
+                "tag": null
+              }
+            ],
+            "total_holders": 333,
+            "insider_network_pct_raw": 2.771,
+            "insider_network_count": 1,
+            "graph_insiders_detected": 5,
+            "lp_locked_pct_rugcheck_summary": 100.0,
+            "market_count": 1
+          },
+          "warnings": []
+        },
+        "failed_criteria": [
+          {
+            "criterion": 2,
+            "name": "insider_concentration",
+            "reason": "Top-10 non-LP wallets hold 30.50% (max 25%)"
+          },
+          {
+            "criterion": 3,
+            "name": "upside_5x_10x",
+            "reason": "Liquidity $3,993 below $30,000; Pair age unknown; Upside score 40/100 below 60"
+          }
+        ],
+        "why_this_could_fail": [
+          "Top-10 non-LP wallets control 30.5% of supply",
+          "Already up 847% in 24h - late entry risk even if under the blowoff cap",
+          "Liquidity is only $3,993; a modest sell can move the price sharply",
+          "Early-slot bundle verification was incomplete (no RPC or unknown pair age)",
+          "High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump"
+        ],
+        "links": {
+          "dexscreener": "https://dexscreener.com/solana/3sdyvygiiddzbawfrbwxnz2y48jnygbxbetxost4asre",
+          "solscan": "https://solscan.io/token/G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump",
+          "rugcheck": "https://rugcheck.xyz/tokens/G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump",
+          "pumpfun": "https://pump.fun/coin/G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump",
+          "fomo": "https://fomo.family/tokens/solana/G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump"
+        },
+        "sources": [
+          "dex_profiles_latest",
+          "rpc_bonding_curve"
+        ],
+        "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
+        "top10_non_lp_pct": 30.502,
+        "max_single_non_lp_pct": 3.816,
+        "insider_network_pct": 2.771,
+        "creator_pct": 0.0,
+        "lp_locked_pct": 100.0,
+        "primary_lp_locked_pct": 100.0,
+        "graduated": false,
+        "venue": null,
+        "liveness": null,
+        "launchpad": "pumpfun",
+        "fomopad_registered": null,
+        "fresh_pair": false,
+        "fresh_graduation": false,
+        "near_graduation": true,
+        "graduation_progress_pct": 121.25,
+        "price_usd": 1.74e-05
+      },
+      {
+        "mint": "H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump",
+        "symbol": "TFLY",
+        "name": "Theseus Fly",
+        "market_cap_usd": 13337.95,
+        "liquidity_usd": 4614.4436,
+        "volume_24h_usd": 78911.22,
+        "price_change_24h_pct": 561.0,
+        "age_hours": 1.474298821111111,
+        "passed_all_three": false,
+        "notify_reason": null,
+        "upside_score": 40,
+        "upside": {
+          "passed": false,
+          "score": 40,
+          "min_score": 60,
+          "breakdown": [
+            {
+              "name": "mcap_headroom",
+              "max": 25,
+              "points": 0,
+              "why": "$13,338 is outside the 5x-10x band"
+            },
+            {
+              "name": "liquidity_depth",
+              "max": 15,
+              "points": 7.0,
+              "why": "liq $4,614 is below the floor; liq/mcap 34.6% is healthy"
+            },
+            {
+              "name": "volume_velocity",
+              "max": 20,
+              "points": 9.0,
+              "why": "24h vol $78,911 is light; vol/mcap 5.9x is very active; 3367 txns"
+            },
+            {
+              "name": "buy_sell_balance",
+              "max": 15,
+              "points": 15,
+              "why": "buy ratio 65.5% (buyers in control)"
+            },
+            {
+              "name": "non_parabolic_entry",
+              "max": 15,
+              "points": 3.0,
+              "why": "+561% in 24h is already extended; only 1.5h old"
+            },
+            {
+              "name": "socials_profile",
+              "max": 5,
+              "points": 5,
+              "why": "DexScreener socials/profile present"
+            },
+            {
+              "name": "multi_pool_traction",
+              "max": 5,
+              "points": 1,
+              "why": "Single pool only"
+            }
+          ],
+          "reason": "Liquidity $4,614 below $30,000; Upside score 40/100 below 60",
+          "inputs": {
+            "market_cap_usd": 13337.95,
+            "liquidity_usd": 4614.4436,
+            "volume_24h_usd": 78911.22,
+            "liq_mcap": 0.346,
+            "vol_mcap": 5.9163,
+            "buy_ratio": 0.6552,
+            "txns_24h": 3367.0,
+            "price_change_24h_pct": 561.0,
+            "age_hours": 1.47,
+            "has_socials": true,
+            "pair_count": 1
+          }
+        },
+        "bundle": {
+          "passed": true,
+          "reason": "No bundled-supply, sniper, copycat, or large coordinated-cluster flags",
+          "checks": [
+            {
+              "name": "rugcheck_risks",
+              "result": "pass",
+              "risk_count": 0,
+              "bundle_hits": [],
+              "mutable_metadata": false
+            },
+            {
+              "name": "rugged_flag",
+              "result": "pass",
+              "rugged": false
+            },
+            {
+              "name": "insider_network_clusters",
+              "result": "pass",
+              "network_count": 2,
+              "graph_insiders_detected": 8,
+              "large_clusters": [],
+              "huge_clusters": []
+            },
+            {
+              "name": "rpc_launch_signatures",
+              "result": "info",
+              "detail": {
+                "performed": true,
+                "target": "2zuXiesLC6sbYhjTDA53tCxmtG47m3wpN3AyawqsU4TP",
+                "signatures_fetched": 40,
+                "unique_slots_in_batch": 8,
+                "oldest_block_time": 1798274669,
+                "newest_block_time": 1798274675,
+                "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
+              }
+            }
+          ],
+          "warnings": [],
+          "rpc_launch_check": {
+            "performed": true,
+            "target": "2zuXiesLC6sbYhjTDA53tCxmtG47m3wpN3AyawqsU4TP",
+            "signatures_fetched": 40,
+            "unique_slots_in_batch": 8,
+            "oldest_block_time": 1798274669,
+            "newest_block_time": 1798274675,
+            "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
+          }
+        },
+        "concentration": {
+          "passed": false,
+          "reason": "Top-10 non-LP wallets hold 26.32% (max 25%)",
+          "metrics": {
+            "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
+            "holder_notes": [
+              "Live RPC returned empty account for BaxyPyY51K9oZ2aZHddhjVPnLFNb4HAX2evr2bMQ2AGy",
+              "Live RPC returned empty account for 2zuXiesLC6sbYhjTDA53tCxmtG47m3wpN3AyawqsU4TP",
+              "Live balances refreshed via RPC; the top-N set itself comes from RugCheck (a larger wallet not in that snapshot could be missed)"
+            ],
+            "top10_non_lp_pct": 26.32,
+            "max_single_non_lp_pct": 3.718,
+            "insider_network_pct": 3.319,
+            "insider_network_pct_may_overlap": true,
+            "creator_pct": 0.0,
+            "creator": "AD9S3DEJV6Ghc8BX3TZz3wtGSH6mdUtYRVcUEUyvpQon",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "lp_locked_pct": 100.0,
+            "primary_lp_locked_pct": 100.0,
+            "primary_pool": {
+              "pubkey": "2zuXiesLC6sbYhjTDA53tCxmtG47m3wpN3AyawqsU4TP",
+              "market_type": "pump_fun",
+              "usd": 4654.04
+            },
+            "unlocked_secondary_pools": [],
+            "excluded_holders": [
+              {
+                "owner": "2zuXiesLC6sbYhjTDA53tCxmtG47m3wpN3AyawqsU4TP",
+                "pct": 34.4309,
+                "tag": "lp_market"
+              }
+            ],
+            "wallet_holders": [
+              {
+                "address": "DYEJBPDK7m2NvVkQHoEGCMkGZZPq1ZyfcFwhY5aagem4",
+                "owner": "6G8Cu53PRgm5aPHxMaZRguYHJfaNxmnmgoR129cKMvJk",
+                "ui_amount": 37180758.60025,
+                "pct": 3.7181,
+                "tag": null
+              },
+              {
+                "address": "EGa7vJ3jCjgx3VdECgU5TpvdKYYUMhBUftkvemLQhyL7",
+                "owner": "8T9ychy4shZUYRu6LFjgNYDWPEQ14KEwyNXsr76fcNZy",
+                "ui_amount": 31846949.540914,
+                "pct": 3.1847,
+                "tag": null
+              },
+              {
+                "address": "ykq1RfjhczTVRfjdSQYw9p7mBMD7SHZGG1baec7A7n7",
+                "owner": "FLY5oVZiLTiZTrACGjZ6byNaJcNHBGnXD4h4U2wiDEMV",
+                "ui_amount": 29033381.728311,
+                "pct": 2.9033,
+                "tag": null
+              },
+              {
+                "address": "8NfzfLwaUAPizndofxCfoqq3HCDddWUwycqxuJL7SPja",
+                "owner": "HneDDt1gZq3tUia2R7KkBiwK6Y6nVf6qQDSUUK2X9jRR",
+                "ui_amount": 26603154.792374,
+                "pct": 2.6603,
+                "tag": null
+              },
+              {
+                "address": "3kp6uZn6uxkR4qqEJeDcvntwTELEbewN26tt9wLhqpgn",
+                "owner": "GxRPtXW6vGHABiweQRrqBkU3sJ1b1sZWxDRv6E48EekF",
+                "ui_amount": 24867787.275487,
+                "pct": 2.4868,
+                "tag": null
+              },
+              {
+                "address": "BPoF3YSL3S14SsYgQqANiKyFXc5eiHPmLmabYV3tL2aA",
+                "owner": "BHCUDt9yXAqFyaDUZzVtbqeqC8nSweMfT3FQaahQznRN",
+                "ui_amount": 24605111.108777,
+                "pct": 2.4605,
+                "tag": null
+              },
+              {
+                "address": "FZWzarvMLZyetxYUkPFNEY39ho6NSkbPXSyJ9L6HoLcc",
+                "owner": "86KFS6eAoq896AGzpzdpmnREFHE5btrou6vkiHxbBpm8",
+                "ui_amount": 23879685.541633,
+                "pct": 2.388,
+                "tag": null
+              },
+              {
+                "address": "AL9spxD5a3UxFmppp3c4zAxUFkpakscw3vkjoy1ZNdiA",
+                "owner": "E8itt1gKkXMWix9xEUKEdSSKQHwT145gsCckjafKG8uW",
+                "ui_amount": 23413890.541377,
+                "pct": 2.3414,
+                "tag": null
+              },
+              {
+                "address": "75fdPMXXah5Jc71PUS38eQVskVCRDcyu6tCBUBPqTr2T",
+                "owner": "2TyvfpnUyYKnKZXUD1k8YtVBkE2ZAxFbUPJ6hA2S3or8",
+                "ui_amount": 22775159.79428,
+                "pct": 2.2775,
+                "tag": null
+              },
+              {
+                "address": "zePRpJgnFsDi9KeqYJ45DPBoHxpmwifLZ2cTZKDNtxj",
+                "owner": "HMEeV8X5hobyeSDjsBSSAYq85sTN83qeX2wfB9bE4RWi",
+                "ui_amount": 18989435.655455,
+                "pct": 1.8989,
+                "tag": null
+              },
+              {
+                "address": "F48pDwQPtdZ9oyB48C615un1GapzESc89F5eCUKppkU9",
+                "owner": "2D8BMNcRxwkEpQABUAjpiFag2qTqhgVNftrnckrussYa",
+                "ui_amount": 18199450.873165,
+                "pct": 1.8199,
+                "tag": null
+              },
+              {
+                "address": "6KRWuhKptgA81DSvPgRJMW5cMpUyurzzh9VYz9qoSnRM",
+                "owner": "E1wk9ZCksmq3XYfwK3yhEAJt13PbLkLPRgR6QnUPDjqY",
+                "ui_amount": 14901410.265675,
+                "pct": 1.4901,
+                "tag": null
+              },
+              {
+                "address": "2VfwWnhzBWnSqkrNPE8craVsKLXJ1zvZDrFjLQwYwfpT",
+                "owner": "79cQfCY83W8T6X2pZprNVNBJbN9WCcmMbQ3LTir9QSaC",
+                "ui_amount": 13185878.113536,
+                "pct": 1.3186,
+                "tag": null
+              },
+              {
+                "address": "3zRrtgieMJq6HMA44N1vtmjrwZ6jGyGKWLBSp1FTMw5C",
+                "owner": "EGfregcTxLicEcdcJ4JiPTUqsKmfvZSSLWTuVUR8dybo",
+                "ui_amount": 12930433.241569,
+                "pct": 1.293,
+                "tag": null
+              },
+              {
+                "address": "7T2BAx7aKZdmaMmXUoSTBLsaviPEj5fSBm9YGEema2Yg",
+                "owner": "B9HoEo7Vf2bBubLqiYFeVPaSzSc73GEupEZt2ZwrVDrm",
+                "ui_amount": 12606320.865164,
+                "pct": 1.2606,
+                "tag": null
+              }
+            ],
+            "total_holders": 444,
+            "insider_network_pct_raw": 3.319,
+            "insider_network_count": 2,
+            "graph_insiders_detected": 8,
+            "lp_locked_pct_rugcheck_summary": 100.0,
+            "market_count": 1
+          },
+          "warnings": []
+        },
+        "failed_criteria": [
+          {
+            "criterion": 2,
+            "name": "insider_concentration",
+            "reason": "Top-10 non-LP wallets hold 26.32% (max 25%)"
+          },
+          {
+            "criterion": 3,
+            "name": "upside_5x_10x",
+            "reason": "Liquidity $4,614 below $30,000; Upside score 40/100 below 60"
+          }
+        ],
+        "why_this_could_fail": [
+          "Top-10 non-LP wallets control 26.3% of supply",
+          "Already up 561% in 24h - late entry risk even if under the blowoff cap",
+          "Liquidity is only $4,614; a modest sell can move the price sharply",
+          "Primary trading history is only 1.5 hours old",
+          "High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump"
+        ],
+        "links": {
+          "dexscreener": "https://dexscreener.com/solana/2zuxieslc6sbyhjtda53tcxmtg47m3wpn3ayawqsu4tp",
+          "solscan": "https://solscan.io/token/H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump",
+          "rugcheck": "https://rugcheck.xyz/tokens/H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump",
+          "pumpfun": "https://pump.fun/coin/H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump",
+          "fomo": "https://fomo.family/tokens/solana/H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump"
+        },
+        "sources": [
+          "dex_profiles_latest",
+          "gt_pumpfun_pools",
+          "rpc_bonding_curve"
+        ],
+        "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
+        "top10_non_lp_pct": 26.32,
+        "max_single_non_lp_pct": 3.718,
+        "insider_network_pct": 3.319,
+        "creator_pct": 0.0,
+        "lp_locked_pct": 100.0,
+        "primary_lp_locked_pct": 100.0,
+        "graduated": false,
+        "venue": null,
+        "liveness": null,
+        "launchpad": "pumpfun",
+        "fomopad_registered": null,
+        "fresh_pair": false,
+        "fresh_graduation": false,
+        "near_graduation": true,
+        "graduation_progress_pct": 85.7,
+        "price_usd": 1.333e-05
+      },
+      {
+        "mint": "GE64hKok6XZBTXvqeTC9qTBaxrhmU6mqbKXnzeUMpump",
+        "symbol": "ZONKO",
+        "name": "Zonko",
+        "market_cap_usd": 10350.83,
+        "liquidity_usd": 4249.7334,
+        "volume_24h_usd": 106613.39,
+        "price_change_24h_pct": 480.0,
+        "age_hours": 15.651243280000001,
+        "passed_all_three": false,
+        "notify_reason": null,
+        "upside_score": 39,
+        "upside": {
+          "passed": false,
+          "score": 39,
+          "min_score": 60,
+          "breakdown": [
+            {
+              "name": "mcap_headroom",
+              "max": 25,
+              "points": 0,
+              "why": "$10,351 is outside the 5x-10x band"
+            },
+            {
+              "name": "liquidity_depth",
+              "max": 15,
+              "points": 7.0,
+              "why": "liq $4,250 is below the floor; liq/mcap 41.1% is healthy"
+            },
+            {
+              "name": "volume_velocity",
+              "max": 20,
+              "points": 12.0,
+              "why": "24h vol $106,613; vol/mcap 10.3x is very active; 4203 txns"
+            },
+            {
+              "name": "buy_sell_balance",
+              "max": 15,
+              "points": 15,
+              "why": "buy ratio 60.5% (buyers in control)"
+            },
+            {
+              "name": "non_parabolic_entry",
+              "max": 15,
+              "points": 4.0,
+              "why": "+480% in 24h is already extended; 15.7h old (young)"
+            },
+            {
+              "name": "socials_profile",
+              "max": 5,
+              "points": 0,
+              "why": "No socials/profile attached"
+            },
+            {
+              "name": "multi_pool_traction",
+              "max": 5,
+              "points": 1,
+              "why": "Single pool only"
+            }
+          ],
+          "reason": "Liquidity $4,250 below $30,000; Upside score 39/100 below 60",
+          "inputs": {
+            "market_cap_usd": 10350.83,
+            "liquidity_usd": 4249.7334,
+            "volume_24h_usd": 106613.39,
+            "liq_mcap": 0.4106,
+            "vol_mcap": 10.3,
+            "buy_ratio": 0.6048,
+            "txns_24h": 4203.0,
+            "price_change_24h_pct": 480.0,
+            "age_hours": 15.65,
+            "has_socials": false,
+            "pair_count": 1
+          }
+        },
+        "bundle": {
+          "passed": true,
+          "reason": "No bundled-supply, sniper, copycat, or large coordinated-cluster flags",
+          "checks": [
+            {
+              "name": "rugcheck_risks",
+              "result": "pass",
+              "risk_count": 0,
+              "bundle_hits": [],
+              "mutable_metadata": false
+            },
+            {
+              "name": "rugged_flag",
+              "result": "pass",
+              "rugged": false
+            },
+            {
+              "name": "insider_network_clusters",
+              "result": "pass",
+              "network_count": 1,
+              "graph_insiders_detected": 4,
+              "large_clusters": [],
+              "huge_clusters": []
+            },
+            {
+              "name": "rpc_launch_signatures",
+              "result": "info",
+              "detail": {
+                "performed": true,
+                "target": "HWSRCzpDPcCreBWMLrUzAiqJzAMmBz1iJ7krxpmrrnuQ",
+                "signatures_fetched": 40,
+                "unique_slots_in_batch": 22,
+                "oldest_block_time": 1798272274,
+                "newest_block_time": 1798274604,
+                "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
+              }
+            }
+          ],
+          "warnings": [],
+          "rpc_launch_check": {
+            "performed": true,
+            "target": "HWSRCzpDPcCreBWMLrUzAiqJzAMmBz1iJ7krxpmrrnuQ",
+            "signatures_fetched": 40,
+            "unique_slots_in_batch": 22,
+            "oldest_block_time": 1798272274,
+            "newest_block_time": 1798274604,
+            "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
+          }
+        },
+        "concentration": {
+          "passed": false,
+          "reason": "Top-10 non-LP wallets hold 27.26% (max 25%)",
+          "metrics": {
+            "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
+            "holder_notes": [
+              "Live RPC returned empty account for D5J4qLXFoVY2HD3tTBuzKVgx4T7GJhCSckGWEPg8WawW",
+              "Live RPC returned empty account for HWSRCzpDPcCreBWMLrUzAiqJzAMmBz1iJ7krxpmrrnuQ",
+              "Live balances refreshed via RPC; the top-N set itself comes from RugCheck (a larger wallet not in that snapshot could be missed)"
+            ],
+            "top10_non_lp_pct": 27.259,
+            "max_single_non_lp_pct": 3.501,
+            "insider_network_pct": 0.782,
+            "insider_network_pct_may_overlap": true,
+            "creator_pct": 2.549,
+            "creator": "GP7kAV8xt9DmLyg5u73PjsP78ZLyDtm9JyyGHQNSzV6M",
+            "mint_authority": null,
+            "freeze_authority": null,
+            "lp_locked_pct": 100.0,
+            "primary_lp_locked_pct": 100.0,
+            "primary_pool": {
+              "pubkey": "HWSRCzpDPcCreBWMLrUzAiqJzAMmBz1iJ7krxpmrrnuQ",
+              "market_type": "pump_fun",
+              "usd": 4244.62
+            },
+            "unlocked_secondary_pools": [],
+            "excluded_holders": [
+              {
+                "owner": "HWSRCzpDPcCreBWMLrUzAiqJzAMmBz1iJ7krxpmrrnuQ",
+                "pct": 35.8749,
+                "tag": "lp_market"
+              }
+            ],
+            "wallet_holders": [
+              {
+                "address": "FigVMd7CFmDnhznFENJipzUH93xzqPGmTdXzMCRQjW4o",
+                "owner": "FCLdoaX6c2qCCHek5uHkMW7Mx9Ywan75dXhWAJDkAwaq",
+                "ui_amount": 35014258.521377,
+                "pct": 3.5014,
+                "tag": null
+              },
+              {
+                "address": "4J5gERfubHdh3ZfJs2TRSQEsB4fHZs3kGejh3bGU3aSg",
+                "owner": "7iLX2oxmzGQPjjkTUzX7ZgarPbwhcoRYycrsMMrpMDik",
+                "ui_amount": 34549942.272792,
+                "pct": 3.455,
+                "tag": null
+              },
+              {
+                "address": "A6TuNjFxgkBSLMfSYshRWq33ixwS9atw7ZMYyAxtEETf",
+                "owner": "GjGsiWQmyMGVLwqGBgiRa9U6n3JSnUeK5gsAqswVVZMV",
+                "ui_amount": 32252730.6053,
+                "pct": 3.2253,
+                "tag": null
+              },
+              {
+                "address": "Dces3KCUMtagphQzrT1JNBxxHmdU4p8CoEa2WmAfCZFf",
+                "owner": "CsAUQSieztyVhQKru24zmipCDqdu1BAEBRwQQN2Dner4",
+                "ui_amount": 28458299.983636,
+                "pct": 2.8458,
+                "tag": null
+              },
+              {
+                "address": "65ZeScsnQ9vxdxyChLeZJr8NgxaqvztJhvNizHyf99nm",
+                "owner": "3uHa2uJRQUnukupfkpD53gvzM8LGkhzbVDrBU1MuVBr1",
+                "ui_amount": 26571498.256872,
+                "pct": 2.6571,
+                "tag": null
+              },
+              {
+                "address": "ADsJWW71kJpgrSiBzXSF5WfXLRpYNzDnhH3EHCh3z5z",
+                "owner": "As7HjL7dzzvbRbaD3WCun47robib2kmAKRXMvjHkSMB5",
+                "ui_amount": 26495936.461379,
+                "pct": 2.6496,
+                "tag": null
+              },
+              {
+                "address": "DHz8KcCn9Ydb27p7KB4AgcHgao7iBmR3iSoNv5dP4c9s",
+                "owner": "GP7kAV8xt9DmLyg5u73PjsP78ZLyDtm9JyyGHQNSzV6M",
+                "ui_amount": 25485429.27299,
+                "pct": 2.5485,
+                "tag": null
+              },
+              {
+                "address": "2C6KkNEzHWMnMoT8TZFRNezhfVDdPK7JBDYmPwSV32iW",
+                "owner": "6CB2j3UZiNFcQezHC3zNrzR76xscV6SrqomscsEoaP6D",
+                "ui_amount": 24627992.935054,
+                "pct": 2.4628,
+                "tag": null
+              },
+              {
+                "address": "249B56vdudCCRhT2QwJZKWBvZHj7RnMeLaN6FDqDc4wX",
+                "owner": "C133QmcxEqB3yHxnL7Comdhi1ZSwgvntXGMPGTYndwSf",
+                "ui_amount": 22451390.414726,
+                "pct": 2.2451,
+                "tag": null
+              },
+              {
+                "address": "HdE4EFoiURFDRwUBcrXhmuKppjrj26Dxd7C6YNVSZVmj",
+                "owner": "2WN9sY5tSg1XzJwYsdjt3QzKKQ3pHTeB5qfMGWfmywB1",
+                "ui_amount": 16684745.978359,
+                "pct": 1.6685,
+                "tag": null
+              },
+              {
+                "address": "56Z9uAFaAxnvLrPf1Y4NMooMwNJNucifvKUSDNaT7j56",
+                "owner": "AKDK9ArhmHqEX12rf37nswLRhjxYKoeuYNJzrykF682x",
+                "ui_amount": 16007999.572047,
+                "pct": 1.6008,
+                "tag": null
+              },
+              {
+                "address": "C5EiHKw12KjJfAYG1Vba86QUhvFdWTRZaG2Z9zgP86T1",
+                "owner": "CjQciBqZxvaf2PSrKat6Ew1GoSraoecDU6rxBPMpgjKv",
+                "ui_amount": 15386588.582143,
+                "pct": 1.5387,
+                "tag": null
+              },
+              {
+                "address": "8yTsrRhQpHv92KskFwmUipMnvptaEf7PPwJRYyWYNWR",
+                "owner": "cgejrJn666DVFJLswAHyP9RkRxof4VuUF4HxyVfr5YS",
+                "ui_amount": 15068672.068196,
+                "pct": 1.5069,
+                "tag": null
+              },
+              {
+                "address": "Ed7rds57VYS3wq4aFEui6Q3LdCh5jwJ7Kwz418HXe744",
+                "owner": "DpmYsFd5aG33eKXWQCgcbGQd5ZPCA4M5peNqhJUhdB6N",
+                "ui_amount": 15046258.267007,
+                "pct": 1.5046,
+                "tag": null
+              },
+              {
+                "address": "DiaeDTNGBQm893FvEiko36DZo1Gxike29sRs7n3f9ZCd",
+                "owner": "6wn4kFNjqDNidEha37bWHSzWZk3vf5FiCgZm2MBX5umz",
+                "ui_amount": 14264838.076426,
+                "pct": 1.4265,
+                "tag": null
+              }
+            ],
+            "total_holders": 548,
+            "insider_network_pct_raw": 0.782,
+            "insider_network_count": 1,
+            "graph_insiders_detected": 4,
+            "lp_locked_pct_rugcheck_summary": 100.0,
+            "market_count": 1
+          },
+          "warnings": []
+        },
+        "failed_criteria": [
+          {
+            "criterion": 2,
+            "name": "insider_concentration",
+            "reason": "Top-10 non-LP wallets hold 27.26% (max 25%)"
+          },
+          {
+            "criterion": 3,
+            "name": "upside_5x_10x",
+            "reason": "Liquidity $4,250 below $30,000; Upside score 39/100 below 60"
+          }
+        ],
+        "why_this_could_fail": [
+          "Top-10 non-LP wallets control 27.3% of supply",
+          "Already up 480% in 24h - late entry risk even if under the blowoff cap",
+          "Liquidity is only $4,250; a modest sell can move the price sharply",
+          "Primary trading history is only 15.7 hours old",
+          "High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump"
+        ],
+        "links": {
+          "dexscreener": "https://dexscreener.com/solana/hwsrczpdpccrebwmlruzaiqjzammbz1ij7krxpmrrnuq",
+          "solscan": "https://solscan.io/token/GE64hKok6XZBTXvqeTC9qTBaxrhmU6mqbKXnzeUMpump",
+          "rugcheck": "https://rugcheck.xyz/tokens/GE64hKok6XZBTXvqeTC9qTBaxrhmU6mqbKXnzeUMpump",
+          "pumpfun": "https://pump.fun/coin/GE64hKok6XZBTXvqeTC9qTBaxrhmU6mqbKXnzeUMpump",
+          "fomo": "https://fomo.family/tokens/solana/GE64hKok6XZBTXvqeTC9qTBaxrhmU6mqbKXnzeUMpump"
+        },
+        "sources": [
+          "gt_pumpfun_pools",
+          "rpc_bonding_curve"
+        ],
+        "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
+        "top10_non_lp_pct": 27.259,
+        "max_single_non_lp_pct": 3.501,
+        "insider_network_pct": 0.782,
+        "creator_pct": 2.549,
+        "lp_locked_pct": 100.0,
+        "primary_lp_locked_pct": 100.0,
+        "graduated": false,
+        "venue": null,
+        "liveness": null,
+        "launchpad": "pumpfun",
+        "fomopad_registered": null,
+        "fresh_pair": false,
+        "fresh_graduation": false,
+        "near_graduation": true,
+        "graduation_progress_pct": 81.01,
+        "price_usd": 1.035e-05
+      },
+      {
+        "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
+        "symbol": "PRIME",
+        "name": "PRIME",
+        "market_cap_usd": 18134.89,
+        "liquidity_usd": 4112.97289456956,
+        "volume_24h_usd": 7220.78,
+        "price_change_24h_pct": 30.04,
+        "age_hours": 129.22902105111112,
+        "passed_all_three": false,
+        "notify_reason": null,
+        "upside_score": 47,
+        "upside": {
+          "passed": false,
+          "score": 47,
+          "min_score": 60,
+          "breakdown": [
+            {
+              "name": "mcap_headroom",
+              "max": 25,
+              "points": 0,
+              "why": "$18,135 is outside the 5x-10x band"
+            },
+            {
+              "name": "liquidity_depth",
+              "max": 15,
+              "points": 7.0,
+              "why": "liq $4,113 is below the floor; liq/mcap 22.7% is healthy"
+            },
+            {
+              "name": "volume_velocity",
+              "max": 20,
+              "points": 4.0,
+              "why": "24h vol $7,221 is light; vol/mcap 39.8% meets the floor; 239 txns"
+            },
+            {
+              "name": "buy_sell_balance",
+              "max": 15,
+              "points": 15,
+              "why": "buy ratio 64.9% (buyers in control)"
+            },
+            {
+              "name": "non_parabolic_entry",
+              "max": 15,
+              "points": 15,
+              "why": "24h change +30% is a non-parabolic entry; 129.2h old (established enough to not be a brand-new launch)"
+            },
+            {
+              "name": "socials_profile",
+              "max": 5,
+              "points": 5,
+              "why": "DexScreener socials/profile present"
+            },
+            {
+              "name": "multi_pool_traction",
+              "max": 5,
+              "points": 1,
+              "why": "Single pool only"
+            }
+          ],
+          "reason": "Liquidity $4,113 below $30,000; Upside score 47/100 below 60",
+          "inputs": {
+            "market_cap_usd": 18134.89,
+            "liquidity_usd": 4112.97289456956,
+            "volume_24h_usd": 7220.78,
+            "liq_mcap": 0.2268,
+            "vol_mcap": 0.3982,
+            "buy_ratio": 0.6485,
+            "txns_24h": 239.0,
+            "price_change_24h_pct": 30.04,
+            "age_hours": 129.23,
             "has_socials": true,
             "pair_count": 1
           }
@@ -7541,7 +8154,7 @@
                   "name": "Single holder ownership",
                   "level": "danger",
                   "description": "One user holds a large amount of the token supply",
-                  "value": "50.10%"
+                  "value": "50.18%"
                 },
                 {
                   "name": "Copycat token",
@@ -7574,7 +8187,7 @@
         },
         "concentration": {
           "passed": false,
-          "reason": "Top-10 non-LP wallets hold 66.19% (max 25%); Largest non-LP wallet holds 50.10% (max 8%)",
+          "reason": "Top-10 non-LP wallets hold 67.06% (max 25%); Largest non-LP wallet holds 50.18% (max 8%)",
           "metrics": {
             "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
             "holder_notes": [
@@ -7582,8 +8195,8 @@
               "Live RPC returned empty account for 4BcEg3WY5H8CCMkfnrvYtVcR6P8viPbfnYtHPAfJFyVn",
               "Live balances refreshed via RPC; the top-N set itself comes from RugCheck (a larger wallet not in that snapshot could be missed)"
             ],
-            "top10_non_lp_pct": 66.194,
-            "max_single_non_lp_pct": 50.097,
+            "top10_non_lp_pct": 67.055,
+            "max_single_non_lp_pct": 50.178,
             "insider_network_pct": 0.0,
             "insider_network_pct_may_overlap": true,
             "creator_pct": 0.0,
@@ -7595,13 +8208,13 @@
             "primary_pool": {
               "pubkey": "4BcEg3WY5H8CCMkfnrvYtVcR6P8viPbfnYtHPAfJFyVn",
               "market_type": "pump_fun",
-              "usd": 4902.73
+              "usd": 4952.53
             },
             "unlocked_secondary_pools": [],
             "excluded_holders": [
               {
                 "owner": "4BcEg3WY5H8CCMkfnrvYtVcR6P8viPbfnYtHPAfJFyVn",
-                "pct": 27.9076,
+                "pct": 25.3183,
                 "tag": "lp_market"
               }
             ],
@@ -7609,15 +8222,15 @@
               {
                 "address": "BA93km1WKMPC3PXv8S9kCZ5G1kMZ2qLzSPTN5KGQXnKR",
                 "owner": "C9JuAnLpVtdoRfDQ41HzRLtvYKCcw1TULwQC3eW42Zg7",
-                "ui_amount": 500967796.177721,
-                "pct": 50.0968,
+                "ui_amount": 501782258.644435,
+                "pct": 50.1782,
                 "tag": null
               },
               {
                 "address": "hN3gfwL1HggU8ah7W6fUKfHzj1BFHL6F3U7Btr457ke",
                 "owner": "3FKkTnH4PhQrikkDoYBh1aQtQgLFLkSTY64yUwArGtEt",
-                "ui_amount": 51486887.749865,
-                "pct": 5.1487,
+                "ui_amount": 51548264.16515,
+                "pct": 5.1548,
                 "tag": null
               },
               {
@@ -7630,8 +8243,15 @@
               {
                 "address": "DJnSEi1W4pLZEgF5pVUy3uosejXTtiqJ4eUMBYPW5kg9",
                 "owner": "4H2fgh1HXyL8G8zkzmjKAo97cFY3fPEnZ6Gj6zQDtcPg",
-                "ui_amount": 24265404.255997,
-                "pct": 2.4265,
+                "ui_amount": 24397505.333068,
+                "pct": 2.4398,
+                "tag": null
+              },
+              {
+                "address": "2fgG8wjwGpoemcSctK8jDNVxC1xXtVw4THKfAanYKuqN",
+                "owner": "57R6ezHGpJT8g2KR8C8iL2rubvk7ub7xFvEMZbCDieGc",
+                "ui_amount": 13745946.662312,
+                "pct": 1.3746,
                 "tag": null
               },
               {
@@ -7703,16 +8323,9 @@
                 "ui_amount": 4878519.827683,
                 "pct": 0.4879,
                 "tag": null
-              },
-              {
-                "address": "8QNg4yvqEimAPKvhDC5GaZFps1m33EnrgSpJtwK48Cpd",
-                "owner": "6VrK9NhaztbU2wmWWpKjzvkhXK6wzD6mmX8qSvyggTdW",
-                "ui_amount": 4718131.199354,
-                "pct": 0.4718,
-                "tag": null
               }
             ],
-            "total_holders": 137,
+            "total_holders": 150,
             "insider_network_pct_raw": 0.0,
             "insider_network_count": 0,
             "graph_insiders_detected": 0,
@@ -7730,18 +8343,18 @@
           {
             "criterion": 2,
             "name": "insider_concentration",
-            "reason": "Top-10 non-LP wallets hold 66.19% (max 25%); Largest non-LP wallet holds 50.10% (max 8%)"
+            "reason": "Top-10 non-LP wallets hold 67.06% (max 25%); Largest non-LP wallet holds 50.18% (max 8%)"
           },
           {
             "criterion": 3,
             "name": "upside_5x_10x",
-            "reason": "Liquidity $3,756 below $30,000; Upside score 46/100 below 60"
+            "reason": "Liquidity $4,113 below $30,000; Upside score 47/100 below 60"
           }
         ],
         "why_this_could_fail": [
-          "A single non-LP wallet holds 50.1% and can dump",
-          "Top-10 non-LP wallets control 66.2% of supply",
-          "Liquidity is only $3,756; a modest sell can move the price sharply",
+          "A single non-LP wallet holds 50.2% and can dump",
+          "Top-10 non-LP wallets control 67.1% of supply",
+          "Liquidity is only $4,113; a modest sell can move the price sharply",
           "Early-slot bundle verification was incomplete (pair older than 72h; skipped expensive launch-signature walk)",
           "High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump"
         ],
@@ -7753,14 +8366,13 @@
           "fomo": "https://fomo.family/tokens/solana/GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump"
         },
         "sources": [
-          "dex_profiles_latest",
           "dex_boosts_latest",
           "dex_boosts_top",
           "rpc_bonding_curve"
         ],
         "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
-        "top10_non_lp_pct": 66.194,
-        "max_single_non_lp_pct": 50.097,
+        "top10_non_lp_pct": 67.055,
+        "max_single_non_lp_pct": 50.178,
         "insider_network_pct": 0.0,
         "creator_pct": 0.0,
         "lp_locked_pct": 100.0,
@@ -7773,341 +8385,8 @@
         "fresh_pair": false,
         "fresh_graduation": false,
         "near_graduation": true,
-        "graduation_progress_pct": 111.69,
-        "price_usd": 1.591e-05
-      },
-      {
-        "mint": "ERq7U6ghFM1jVjukEpdgqnRsWQSmnAGY8Jjm47GHEvRQ",
-        "symbol": "$SUSDUCK",
-        "name": "SUS DUCK \ud83e\udd86",
-        "market_cap_usd": 17494.0,
-        "liquidity_usd": 30147.52,
-        "volume_24h_usd": 11282.34,
-        "price_change_24h_pct": 30.76,
-        "age_hours": 0.06182000666666666,
-        "passed_all_three": false,
-        "notify_reason": null,
-        "upside_score": 33,
-        "upside": {
-          "passed": false,
-          "score": 33,
-          "min_score": 60,
-          "breakdown": [
-            {
-              "name": "mcap_headroom",
-              "max": 25,
-              "points": 0,
-              "why": "$17,494 is outside the 5x-10x band"
-            },
-            {
-              "name": "liquidity_depth",
-              "max": 15,
-              "points": 9.0,
-              "why": "liq $30,148 is thin; liq/mcap 172.3% is healthy"
-            },
-            {
-              "name": "volume_velocity",
-              "max": 20,
-              "points": 5.0,
-              "why": "24h vol $11,282 is light; vol/mcap 64.5% is active"
-            },
-            {
-              "name": "buy_sell_balance",
-              "max": 15,
-              "points": 15,
-              "why": "buy ratio 56.9% (buyers in control)"
-            },
-            {
-              "name": "non_parabolic_entry",
-              "max": 15,
-              "points": 3,
-              "why": "24h change +31% is a non-parabolic entry; only 0.1h old"
-            },
-            {
-              "name": "socials_profile",
-              "max": 5,
-              "points": 0,
-              "why": "No socials/profile attached"
-            },
-            {
-              "name": "multi_pool_traction",
-              "max": 5,
-              "points": 1,
-              "why": "Single pool only"
-            }
-          ],
-          "reason": "Upside score 33/100 below 60",
-          "inputs": {
-            "market_cap_usd": 17494.0,
-            "liquidity_usd": 30147.52,
-            "volume_24h_usd": 11282.34,
-            "liq_mcap": 1.7233,
-            "vol_mcap": 0.6449,
-            "buy_ratio": 0.5686,
-            "txns_24h": 153.0,
-            "price_change_24h_pct": 30.76,
-            "age_hours": 0.06,
-            "has_socials": false,
-            "pair_count": 1
-          }
-        },
-        "bundle": {
-          "passed": false,
-          "reason": "RugCheck bundle/safety flags: Large Amount of LP Unlocked",
-          "checks": [
-            {
-              "name": "rugcheck_risks",
-              "result": "fail",
-              "risk_count": 2,
-              "bundle_hits": [
-                {
-                  "name": "Large Amount of LP Unlocked",
-                  "level": "danger",
-                  "description": "A large amount of LP tokens are unlocked, allowing the owner to remove liquidity at any point.",
-                  "value": "100.00%"
-                }
-              ],
-              "mutable_metadata": false
-            },
-            {
-              "name": "rugged_flag",
-              "result": "pass",
-              "rugged": false
-            },
-            {
-              "name": "insider_network_clusters",
-              "result": "pass",
-              "network_count": 0,
-              "graph_insiders_detected": 0,
-              "large_clusters": [],
-              "huge_clusters": []
-            },
-            {
-              "name": "rpc_launch_signatures",
-              "result": "info",
-              "detail": {
-                "performed": true,
-                "target": "5h1xKaVxhhircbMZztEv3Y6BdAe9TYy5Kf8938YF6jR7",
-                "signatures_fetched": 40,
-                "unique_slots_in_batch": 35,
-                "oldest_block_time": 1798251079,
-                "newest_block_time": 1798251135,
-                "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
-              }
-            }
-          ],
-          "warnings": [],
-          "rpc_launch_check": {
-            "performed": true,
-            "target": "5h1xKaVxhhircbMZztEv3Y6BdAe9TYy5Kf8938YF6jR7",
-            "signatures_fetched": 40,
-            "unique_slots_in_batch": 35,
-            "oldest_block_time": 1798251079,
-            "newest_block_time": 1798251135,
-            "note": "Signature list has no signers; full early-buyer clustering would need getTransaction and was not run"
-          }
-        },
-        "concentration": {
-          "passed": false,
-          "reason": "Weighted LP locked/burned 0.00% (min 40%); Primary pool LP locked/burned 0.00% (min 90%)",
-          "metrics": {
-            "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
-            "holder_notes": [
-              "Live balances refreshed via RPC; the top-N set itself comes from RugCheck (a larger wallet not in that snapshot could be missed)"
-            ],
-            "top10_non_lp_pct": 5.713,
-            "max_single_non_lp_pct": 2.698,
-            "insider_network_pct": 0.0,
-            "insider_network_pct_may_overlap": true,
-            "creator_pct": 0.0,
-            "creator": "AMa3WL6TaF6gjzfRZ2GHn6Q2sJ1odsu3P37f9scdfmez",
-            "mint_authority": null,
-            "freeze_authority": null,
-            "lp_locked_pct": 0.0,
-            "primary_lp_locked_pct": 0.0,
-            "primary_pool": {
-              "pubkey": "5h1xKaVxhhircbMZztEv3Y6BdAe9TYy5Kf8938YF6jR7",
-              "market_type": "pump_fun_amm",
-              "usd": 30187.72
-            },
-            "unlocked_secondary_pools": [],
-            "excluded_holders": [
-              {
-                "owner": "5h1xKaVxhhircbMZztEv3Y6BdAe9TYy5Kf8938YF6jR7",
-                "pct": 86.0684,
-                "tag": "lp_market"
-              },
-              {
-                "owner": "5h1xKaVxhhircbMZztEv3Y6BdAe9TYy5Kf8938YF6jR7",
-                "pct": 0.0,
-                "tag": "lp_market"
-              }
-            ],
-            "wallet_holders": [
-              {
-                "address": "94qweMmt7XKY2wkvSePYxE9gdCmhb6NsGGfYKTeXz7YC",
-                "owner": "2HPx9Aeegdxmn3D6iksvLFqWsKo9myi2f8zHTMFMeSeV",
-                "ui_amount": 26978132.03473,
-                "pct": 2.6978,
-                "tag": null
-              },
-              {
-                "address": "4eL3JrN13bUQdhrG7EAtdyxKTFT5gdvxZygq5WmTtzG9",
-                "owner": "6kcR9SgA4uYpdKCQzBj1NgxG5cDarAyFE7g5dzZABV8b",
-                "ui_amount": 3646049.053411,
-                "pct": 0.3646,
-                "tag": null
-              },
-              {
-                "address": "FHXmDyhPxUjvULC4qgMTzM6Rk6bRVjKnPoggfW5QQQWP",
-                "owner": "2BY1dZe7uhC7zD8ffrs5PzVWmZ599Ph7r8f67AAohMGQ",
-                "ui_amount": 3636235.443178,
-                "pct": 0.3636,
-                "tag": null
-              },
-              {
-                "address": "GA4wWjovvyFoa3qbJLn4ea5A8hc1Nd2sboD5PJVMM6x",
-                "owner": "3NdddJa6BVneE3ArdskveKUnFtttX3FVPUdwFRouoN9K",
-                "ui_amount": 3537463.070011,
-                "pct": 0.3537,
-                "tag": null
-              },
-              {
-                "address": "4jmDjMxgDR2HS6vggmBrYh8j4ZBJhktKRCffrndoPktK",
-                "owner": "5Z5kYkyyz3hVSepvS3m6gA2vDBAd1pypiFwCAazeUcTm",
-                "ui_amount": 3415104.549114,
-                "pct": 0.3415,
-                "tag": null
-              },
-              {
-                "address": "97hbHzjYYLe1UrSgZqVSaE4iZN1bWYeF7HsPTCjWdyP",
-                "owner": "2j7CjtmoCCewMj3BVSgVr9A6awMaPfcBhZ9YRggRb8EF",
-                "ui_amount": 3315066.530803,
-                "pct": 0.3315,
-                "tag": null
-              },
-              {
-                "address": "DW2v1sN1J9wHtYNLoZaYRF3uWfnTwXb4XuXUTVK9gydh",
-                "owner": "3jGTZi1e84NTFGfh2mSSTfJ7ohfzhq3eTHfiehNBUFk7",
-                "ui_amount": 3249208.769035,
-                "pct": 0.3249,
-                "tag": null
-              },
-              {
-                "address": "VvivGFbdh6dHZcrE1TC1LPz7VxXKb8fmQVcSFU2qLKM",
-                "owner": "5ZRLsGdjP6UZLHYqxEtD9241xZ9oHmMH4n5kgcn4d88K",
-                "ui_amount": 3157890.878022,
-                "pct": 0.3158,
-                "tag": null
-              },
-              {
-                "address": "3GBjeSpb6peMX2G3xifv2vezEbdJwZ7QYaxLzA7nCbcr",
-                "owner": "3tRYKLHJE7DvmngbrYbRkNGLwta3LRNhKuczX3BcjJss",
-                "ui_amount": 3112280.324037,
-                "pct": 0.3112,
-                "tag": null
-              },
-              {
-                "address": "66KWSEptF9gGgJ1LmQBeP4bDmd2t8RADHP2M6kyixqGs",
-                "owner": "2LJ8s862jKnpWbQEPDXUzCKM4Cm8Zt2Lx98ZuUiu7qfU",
-                "ui_amount": 3089309.729727,
-                "pct": 0.3089,
-                "tag": null
-              },
-              {
-                "address": "9N21Vz4ds6nybZogEd6kwG6VMkts3yMSXN16wD6jiNbx",
-                "owner": "1h625smowic2WJq1sBXojhxDF2adJz8bJj2UwrSv1R2",
-                "ui_amount": 2862462.685019,
-                "pct": 0.2862,
-                "tag": null
-              },
-              {
-                "address": "7sPXsbXyCLPwkYC9cWHkyy88AD5hP1qTBPkVuZGPgvLi",
-                "owner": "2Giyf5L9mrfw22GpLvPztxMBiZE5x6BMUcxxMSUbo7af",
-                "ui_amount": 2829134.928805,
-                "pct": 0.2829,
-                "tag": null
-              },
-              {
-                "address": "J3AohQ1QXknTyuqoRiPn2kF31YJ4bnH6JNZGa1v1RyMV",
-                "owner": "3GKNZSumqN5dC8uUCGhXuqMZhYTuuZEWTchBGZuNDfkY",
-                "ui_amount": 2813693.681732,
-                "pct": 0.2814,
-                "tag": null
-              },
-              {
-                "address": "AQF6YpTYJTYtEobxuU76efxqR4t61yFXDX3WBS8Fghd4",
-                "owner": "5LxbyU955YxtGWdhyjyMvoUENo6YP4QrtFa9kopgKwxM",
-                "ui_amount": 2763169.078815,
-                "pct": 0.2763,
-                "tag": null
-              },
-              {
-                "address": "RrUbLWkgqQAdhsQwgWdTvFDQ2UoTekxKGtgV1CQQ9sD",
-                "owner": "2BjqhvNrAF6bQiAUUE5THre9pW9quaJRkvgZTJxjwCSe",
-                "ui_amount": 2657747.416526,
-                "pct": 0.2658,
-                "tag": null
-              }
-            ],
-            "total_holders": 82,
-            "insider_network_pct_raw": 0.0,
-            "insider_network_count": 0,
-            "graph_insiders_detected": 0,
-            "lp_locked_pct_rugcheck_summary": 6.940310518656826e-10,
-            "market_count": 1
-          },
-          "warnings": []
-        },
-        "failed_criteria": [
-          {
-            "criterion": 1,
-            "name": "bundle",
-            "reason": "RugCheck bundle/safety flags: Large Amount of LP Unlocked"
-          },
-          {
-            "criterion": 2,
-            "name": "insider_concentration",
-            "reason": "Weighted LP locked/burned 0.00% (min 40%); Primary pool LP locked/burned 0.00% (min 90%)"
-          },
-          {
-            "criterion": 3,
-            "name": "upside_5x_10x",
-            "reason": "Upside score 33/100 below 60"
-          }
-        ],
-        "why_this_could_fail": [
-          "Only 0.0% of LP is locked/burned on a liquidity-weighted basis",
-          "Liquidity is only $30,148; a modest sell can move the price sharply",
-          "Primary trading history is only 0.1 hours old",
-          "High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump"
-        ],
-        "links": {
-          "dexscreener": "https://dexscreener.com/solana/5h1xkavxhhircbmzztev3y6bdae9tyy5kf8938yf6jr7",
-          "solscan": "https://solscan.io/token/ERq7U6ghFM1jVjukEpdgqnRsWQSmnAGY8Jjm47GHEvRQ",
-          "rugcheck": "https://rugcheck.xyz/tokens/ERq7U6ghFM1jVjukEpdgqnRsWQSmnAGY8Jjm47GHEvRQ",
-          "fomo": "https://fomo.family/tokens/solana/ERq7U6ghFM1jVjukEpdgqnRsWQSmnAGY8Jjm47GHEvRQ"
-        },
-        "sources": [
-          "gt_new_pools"
-        ],
-        "holder_source": "rpc_getMultipleAccounts_on_rugcheck_top_accounts",
-        "top10_non_lp_pct": 5.713,
-        "max_single_non_lp_pct": 2.698,
-        "insider_network_pct": 0.0,
-        "creator_pct": 0.0,
-        "lp_locked_pct": 0.0,
-        "primary_lp_locked_pct": 0.0,
-        "graduated": true,
-        "venue": "pumpswap",
-        "liveness": null,
-        "launchpad": "other",
-        "fomopad_registered": null,
-        "fresh_pair": true,
-        "fresh_graduation": true,
-        "near_graduation": false,
-        "graduation_progress_pct": null,
-        "price_usd": 1.749e-05
+        "graduation_progress_pct": 124.89,
+        "price_usd": 1.813e-05
       }
     ],
     "newly_flagged": [],
@@ -8115,15 +8394,15 @@
     "discovery": {
       "mode": "fresh",
       "window_sec": 3600.0,
-      "unique_mints_discovered": 199,
-      "unique_mints_in_scope": 84,
-      "dropped_stale_profiles_boosts": 115,
+      "unique_mints_discovered": 158,
+      "unique_mints_in_scope": 69,
+      "dropped_stale_profiles_boosts": 89,
       "counts": {
         "gt_new_pools": 100,
         "gt_new_pools_in_window": 100,
-        "dex_profiles_boosts": 63,
-        "migrations": 4,
-        "near_graduation": 8,
+        "dex_profiles_boosts": 55,
+        "migrations": 3,
+        "near_graduation": 7,
         "dex_pool_lists": 0
       },
       "sources": [
@@ -8135,15 +8414,15 @@
           "status": "partial",
           "fully_paginated": false,
           "in_window": 100,
-          "oldest_pool_created_at": "2026-12-26T02:06:55Z",
+          "oldest_pool_created_at": "2026-12-26T08:40:28Z",
           "note": "GeckoTerminal free plan caps new_pools at page 10, so this feed often covers only the most recent few minutes, not a full hour."
         },
         {
           "name": "geckoterminal:pumpswap/pools",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/pumpswap/pools",
-          "pages_fetched": 2,
-          "items": 20,
-          "status": "partial",
+          "pages_fetched": 1,
+          "items": 0,
+          "status": "error",
           "fully_paginated": false,
           "in_window": 0
         },
@@ -8168,9 +8447,9 @@
         {
           "name": "geckoterminal:raydium-launchlab/pools",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium-launchlab/pools",
-          "pages_fetched": 2,
-          "items": 20,
-          "status": "partial",
+          "pages_fetched": 1,
+          "items": 0,
+          "status": "error",
           "fully_paginated": false,
           "in_window": 0
         },
@@ -8187,21 +8466,21 @@
           "name": "dexscreener:dex_profiles_latest",
           "url": "https://api.dexscreener.com/token-profiles/latest/v1",
           "status": "ok",
-          "items": 24,
+          "items": 27,
           "fully_paginated": false
         },
         {
           "name": "dexscreener:dex_boosts_latest",
           "url": "https://api.dexscreener.com/token-boosts/latest/v1",
           "status": "ok",
-          "items": 20,
+          "items": 14,
           "fully_paginated": false
         },
         {
           "name": "dexscreener:dex_boosts_top",
           "url": "https://api.dexscreener.com/token-boosts/top/v1",
           "status": "ok",
-          "items": 19,
+          "items": 14,
           "fully_paginated": false
         },
         {
@@ -8209,15 +8488,15 @@
           "account": "39azUYFWPz3VHgKCf3VChUwbpURdCHRxjWVowf5jUJjg",
           "url": "https://api.mainnet-beta.solana.com",
           "status": "ok",
-          "signatures": 84,
-          "transactions": 12,
-          "mints": 4
+          "signatures": 46,
+          "transactions": 10,
+          "mints": 3
         },
         {
           "name": "geckoterminal:pump-fun/pools:default",
           "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/pump-fun/pools",
-          "pages_fetched": 6,
-          "items": 100,
+          "pages_fetched": 4,
+          "items": 60,
           "status": "partial",
           "fully_paginated": false
         },
@@ -8231,10 +8510,10 @@
         }
       ],
       "dexscreener_enrich": {
-        "batches": 7,
+        "batches": 6,
         "batches_failed": 0
       },
-      "sol_price_usd": 61.15,
+      "sol_price_usd": 59.88,
       "pumpfun_api": {
         "status": "skipped",
         "reason": "pump.fun frontend API returns Cloudflare 403 from this host; not bypassed. Near-graduation uses GeckoTerminal pump-fun pools plus on-chain bonding-curve accounts via public RPC."
@@ -8242,28 +8521,28 @@
       "gt_new_pools_coverage_note": "Free GeckoTerminal pagination stops at page 10 (~few minutes of new pools). Hour-long PumpSwap graduations come from on-chain MigrateV2 signatures."
     },
     "http_stats": {
-      "geckoterminal_http_200": 12,
-      "geckoterminal_http_429": 28,
-      "geckoterminal_429": 28,
+      "geckoterminal_http_200": 8,
+      "geckoterminal_http_429": 24,
+      "geckoterminal_429": 24,
       "geckoterminal_fail": 8,
-      "dexscreener_http_200": 11,
+      "dexscreener_http_200": 10,
       "rpc_fresh_getSignaturesForAddress_http_200": 1,
-      "rpc_fresh_getTransaction_http_200": 12,
-      "rpc_fresh_getTransaction_http_429": 220,
-      "rpc_fresh_fail": 72,
+      "rpc_fresh_getTransaction_http_200": 10,
+      "rpc_fresh_getTransaction_http_429": 108,
+      "rpc_fresh_fail": 36,
       "rpc_fresh_getMultipleAccounts_http_200": 2,
-      "rugcheck_http_200": 8,
-      "rpc_getTokenSupply_ok": 4,
+      "rugcheck_http_200": 10,
+      "rpc_getTokenSupply_ok": 5,
       "rpc_getTokenLargestAccounts_429": 1,
-      "rpc_getMultipleAccounts_ok": 4,
+      "rpc_getMultipleAccounts_ok": 5,
       "rpc_getSignaturesForAddress_ok": 3
     },
     "http_errors": [
       "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=6",
-      "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/dexes/pumpswap/pools?page=2",
+      "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/dexes/pumpswap/pools?page=1",
       "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium/pools?page=1",
       "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium-clmm/pools?page=1",
-      "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium-launchlab/pools?page=2",
+      "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium-launchlab/pools?page=1",
       "geckoterminal 429 https://api.geckoterminal.com/api/v2/networks/solana/dexes/meteora-damm-v2/pools?page=1",
       "rpc_fresh getTransaction HTTP 429",
       "rpc_fresh getTransaction HTTP 429",
@@ -8309,5 +8588,5 @@
   "notify_now": false,
   "newly_flagged": [],
   "newly_flagged_count": 0,
-  "runtime_sec": 141.98
+  "runtime_sec": 90.61
 }
