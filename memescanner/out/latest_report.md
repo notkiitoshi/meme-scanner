@@ -9,31 +9,25 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 81.57s
+- Runtime: 129.26s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-27 22:51:22 HST (2026-12-28T08:51:22Z) in 81.57s
+- Fresh scan at 2026-12-28 14:54:42 HST (2026-12-29T00:54:42Z) in 129.26s
 - Window: last 3600s
-- Discovered: 163 | in scope: 77 | gated: 5 | inspected: 5
-- Passed all 3: **0** | near passes: 5 | newly flagged: 0
+- Discovered: 210 | in scope: 80 | gated: 3 | inspected: 3
+- Passed all 3: **0** | near passes: 3 | newly flagged: 0
 
-- NEAR tangent `nAmfrfH1dedvjddZZrB97R9xKkarArHFJVaK2uWpump` score=41 [Fomo](https://fomo.family/tokens/solana/nAmfrfH1dedvjddZZrB97R9xKkarArHFJVaK2uWpump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 27.4% of supply
-  - WHY THIS COULD FAIL: Already up 532% in 24h - late entry risk even if under the blowoff cap
-- NEAR FREN `BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump` score=41 [Fomo](https://fomo.family/tokens/solana/BMpQiVuGHnc4tMapd6xnUTgV33HYaQJn8SpAP6WSpump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 6.0% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 25.9% of supply
-- NEAR CHIPWALL `BWQjGLwq5T62CNtGjMou9KCRoTDAfKqYkicoh1Vfmoon` score=33 [Fomo](https://fomo.family/tokens/solana/BWQjGLwq5T62CNtGjMou9KCRoTDAfKqYkicoh1Vfmoon)
-  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
-  - WHY THIS COULD FAIL: Liquidity is only $51,369; a modest sell can move the price sharply
-- NEAR PCT `DNxQ4EXj9Z41pTddqTM48dVUYK4ccRhFZQYuCSVcYM5U` score=28 [Fomo](https://fomo.family/tokens/solana/DNxQ4EXj9Z41pTddqTM48dVUYK4ccRhFZQYuCSVcYM5U)
-  - WHY THIS COULD FAIL: Primary pool LP lock % unavailable
-  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
-- NEAR BAMBI `4kjJz6nSMf6r1bFEK88aQgKTKEcGidi5qj2XJjAEzgBf` score=28 [Fomo](https://fomo.family/tokens/solana/4kjJz6nSMf6r1bFEK88aQgKTKEcGidi5qj2XJjAEzgBf)
-  - WHY THIS COULD FAIL: Primary pool LP lock % unavailable
-  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+- NEAR NEART `4PRvXkVuuh5oU37wKbdA1b32QNXX6iFN5UuEWKF9pump` score=38 [Fomo](https://fomo.family/tokens/solana/4PRvXkVuuh5oU37wKbdA1b32QNXX6iFN5UuEWKF9pump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 22.3% of supply
+  - WHY THIS COULD FAIL: Liquidity is only $5,966; a modest sell can move the price sharply
+- NEAR dap `HGvXN3ext7uXVAZEe1R9MvXQnSbh74YL6jGKz8acpump` score=35 [Fomo](https://fomo.family/tokens/solana/HGvXN3ext7uXVAZEe1R9MvXQnSbh74YL6jGKz8acpump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 24.3% of supply
+  - WHY THIS COULD FAIL: Already up 476% in 24h - late entry risk even if under the blowoff cap
+- NEAR HOPE `CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump` score=41 [Fomo](https://fomo.family/tokens/solana/CbDBSxjzxeXBLAD7y4j8pz2HdQZkrmpKKAKow7Chpump)
+  - WHY THIS COULD FAIL: Insider networks still cluster ~8.4% of supply (upper bound; wallets may overlap)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 21.5% of supply
 
 ## Coverage
 
