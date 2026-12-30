@@ -4,31 +4,33 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 
 ## Run summary
 
-- notify_now: **true**
-- Newly flagged (instant alert): **1**
+- notify_now: **false**
+- Newly flagged (instant alert): **0**
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 124.39s
+- Runtime: 79.23s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-29 17:01:56 HST (2026-12-30T03:01:56Z) in 124.39s
+- Fresh scan at 2026-12-30 00:39:30 HST (2026-12-30T10:39:30Z) in 79.23s
 - Window: last 3600s
-- Discovered: 241 | in scope: 112 | gated: 3 | inspected: 3
-- Passed all 3: **1** | near passes: 2 | newly flagged: 1
+- Discovered: 195 | in scope: 79 | gated: 4 | inspected: 4
+- Passed all 3: **0** | near passes: 4 | newly flagged: 0
 
-- PASS PS3 `5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH` mcap=228026.0 liq=41751.13 [Fomo](https://fomo.family/tokens/solana/5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH) [pump.fun](None) [DexScreener](https://dexscreener.com/solana/fq5czyy5ivqfjtz1xe2w6rvtvkkerwlcemtj5aezxtjz)
-  - WHY THIS COULD FAIL: 1 secondary pool(s) appear unlocked
-  - WHY THIS COULD FAIL: Unlocked secondary meteoraDlmm Btf1oEch... holds ~$3,464 and can be yanked
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 18.1% of supply
-- NEAR dap `HGvXN3ext7uXVAZEe1R9MvXQnSbh74YL6jGKz8acpump` score=49 [Fomo](https://fomo.family/tokens/solana/HGvXN3ext7uXVAZEe1R9MvXQnSbh74YL6jGKz8acpump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 28.2% of supply
-  - WHY THIS COULD FAIL: Liquidity is only $3,653; a modest sell can move the price sharply
-- NEAR CLAUDIO `4EFrE252PACSwUzYd4ujBeGRkRd68dmxk2AammxPpump` score=48 [Fomo](https://fomo.family/tokens/solana/4EFrE252PACSwUzYd4ujBeGRkRd68dmxk2AammxPpump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 25.0% of supply
-  - WHY THIS COULD FAIL: Liquidity is only $6,313; a modest sell can move the price sharply
+- NEAR VAGINA `4paiVkouq9dksPP9SoigGfvQvYAp2iL3oNWfxBALpump` score=40 [Fomo](https://fomo.family/tokens/solana/4paiVkouq9dksPP9SoigGfvQvYAp2iL3oNWfxBALpump)
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 21.5% of supply
+  - WHY THIS COULD FAIL: Already up 407% in 24h - late entry risk even if under the blowoff cap
+- NEAR AIBC `H5794sRZFstJkfk7kZTeH75nWnfE4bUznTbTV2bhpump` score=31 [Fomo](https://fomo.family/tokens/solana/H5794sRZFstJkfk7kZTeH75nWnfE4bUznTbTV2bhpump)
+  - WHY THIS COULD FAIL: Already up 607% in 24h - late entry risk even if under the blowoff cap
+  - WHY THIS COULD FAIL: Liquidity is only $4,506; a modest sell can move the price sharply
+- NEAR NOVALUE `E7493WNXS2P7pqAVXuRX67xrm4vtVLmiVDZVAmHfZ9of` score=36 [Fomo](https://fomo.family/tokens/solana/E7493WNXS2P7pqAVXuRX67xrm4vtVLmiVDZVAmHfZ9of)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: Already up 1039% in 24h - late entry risk even if under the blowoff cap
+- NEAR VAGINA `6rR4JqyH6T2xa2fQXjbuxiBPAJvk5UwQQG7YXZug68iZ` score=39 [Fomo](https://fomo.family/tokens/solana/6rR4JqyH6T2xa2fQXjbuxiBPAJvk5UwQQG7YXZug68iZ)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: Liquidity is only $38,281; a modest sell can move the price sharply
 
 ## Coverage
 
@@ -91,30 +93,7 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 
 ## Newly flagged (instant alert now)
 
-### PS3 - PlayStation 3
-
-- Mint: `5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH`
-- Market cap: $228,026
-- Liquidity: $41,751
-- 24h volume: $523,667
-- 24h change: +419.0%
-- Age: 0.1h
-- Upside score: 61/100
-- Top-10 non-LP: 18.069% | max wallet: 2.894% | insider nets: 0.559% | creator: 0.0% | LP locked: 87.519%
-- Holder source: rpc_getMultipleAccounts_on_rugcheck_top_accounts
-- Notify reason: new
-- DexScreener: https://dexscreener.com/solana/fq5czyy5ivqfjtz1xe2w6rvtvkkerwlcemtj5aezxtjz
-- Solscan: https://solscan.io/token/5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH
-- RugCheck: https://rugcheck.xyz/tokens/5J1jLq1q2Xuwh1RE5f7agB2fC4ad3WYkorrAvtDHETCH
-
-WHY THIS COULD FAIL:
-- 1 secondary pool(s) appear unlocked
-- Unlocked secondary meteoraDlmm Btf1oEch... holds ~$3,464 and can be yanked
-- Top-10 non-LP wallets control 18.1% of supply
-- Already up 419% in 24h - late entry risk even if under the blowoff cap
-- Liquidity is only $41,751; a modest sell can move the price sharply
-- Primary trading history is only 0.1 hours old
-- High meme-coin beta: even a clean setup can go to zero on a sector fade or a dev dump
+None this run.
 
 ## Already alerted (cooldown, no instant re-alert)
 
