@@ -9,28 +9,22 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 164.03s
+- Runtime: 87.07s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2026-12-30 17:10:13 HST (2026-12-31T03:10:13Z) in 164.03s
+- Fresh scan at 2026-12-31 01:03:40 HST (2026-12-31T11:03:40Z) in 87.07s
 - Window: last 3600s
-- Discovered: 228 | in scope: 97 | gated: 4 | inspected: 4
-- Passed all 3: **0** | near passes: 4 | newly flagged: 0
+- Discovered: 216 | in scope: 87 | gated: 2 | inspected: 2
+- Passed all 3: **0** | near passes: 2 | newly flagged: 0
 
-- NEAR GGL `E7X1GwgJDBHKb4nSUncviNdpezRgtpCmF9vpZcQu8MzK` score=43 [Fomo](https://fomo.family/tokens/solana/E7X1GwgJDBHKb4nSUncviNdpezRgtpCmF9vpZcQu8MzK)
-  - WHY THIS COULD FAIL: Insider networks still cluster ~14.9% of supply (upper bound; wallets may overlap)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 25.4% of supply
-- NEAR CROWN `ESSzVbRPRsXkWJoRozU85o4WxJoFzi8d457jTn5Kpump` score=39 [Fomo](https://fomo.family/tokens/solana/ESSzVbRPRsXkWJoRozU85o4WxJoFzi8d457jTn5Kpump)
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 19.6% of supply
-  - WHY THIS COULD FAIL: Already up 506% in 24h - late entry risk even if under the blowoff cap
-- NEAR Deer `GR2C2K1q8yzDZ6PpPpsm223Z976EHomLDJGRHM4jpump` score=35 [Fomo](https://fomo.family/tokens/solana/GR2C2K1q8yzDZ6PpPpsm223Z976EHomLDJGRHM4jpump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 5.1% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 30.1% of supply
-- NEAR SOLTUBE `CnvvfudV1mWfbzKTyWWZw8ErWEXGzb2KCb2Q94ERpump` score=33 [Fomo](https://fomo.family/tokens/solana/CnvvfudV1mWfbzKTyWWZw8ErWEXGzb2KCb2Q94ERpump)
-  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.1% and can dump
-  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 37.3% of supply
+- NEAR FRIED `A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump` score=36 [Fomo](https://fomo.family/tokens/solana/A63mTpArXJyraj87ZF7nx1GQAjtVtfEuXgrFGLMNpump)
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.4% and can dump
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 30.2% of supply
+- NEAR HERMIT `BhfphmUtjUTfj2RfsaTrt97AuvH8BkKTfZfMMFWcpump` score=36 [Fomo](https://fomo.family/tokens/solana/BhfphmUtjUTfj2RfsaTrt97AuvH8BkKTfZfMMFWcpump)
+  - WHY THIS COULD FAIL: A single non-LP wallet holds 4.3% and can dump
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 26.8% of supply
 
 ## Coverage
 
