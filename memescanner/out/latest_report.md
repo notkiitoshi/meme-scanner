@@ -9,16 +9,22 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 461.84s
+- Runtime: 246.67s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2027-01-01 16:56:35 HST (2027-01-02T02:56:35Z) in 461.84s
+- Fresh scan at 2027-01-02 00:09:04 HST (2027-01-02T10:09:04Z) in 246.67s
 - Window: last 3600s
-- Discovered: 229 | in scope: 102 | gated: 0 | inspected: 0
-- Passed all 3: **0** | near passes: 0 | newly flagged: 0
+- Discovered: 211 | in scope: 85 | gated: 2 | inspected: 2
+- Passed all 3: **0** | near passes: 2 | newly flagged: 0
 
+- NEAR P27 `EYUeeYfkCXDyehY1KzDqJr7K1Wgmqtor7m4SL4YzqCLg` score=45 [Fomo](https://fomo.family/tokens/solana/EYUeeYfkCXDyehY1KzDqJr7K1Wgmqtor7m4SL4YzqCLg)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: Top-10 non-LP wallets control 19.1% of supply
+- NEAR W `FkAbbe7n1fCHmayb7XwqAQMK47Dhe5SBHmVUygKwo65w` score=21 [Fomo](https://fomo.family/tokens/solana/FkAbbe7n1fCHmayb7XwqAQMK47Dhe5SBHmVUygKwo65w)
+  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
+  - WHY THIS COULD FAIL: Already up 1072% in 24h - late entry risk even if under the blowoff cap
 
 ## Coverage
 
