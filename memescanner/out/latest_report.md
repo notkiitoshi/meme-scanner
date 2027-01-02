@@ -9,22 +9,16 @@ Read-only research / instant alerts. Fake signals are never invented. **Default 
 - Passed all 3 (including already-alerted): **10**
 - Discovered: 228835 unique mints
 - Deeply inspected: 53
-- Runtime: 193.19s
+- Runtime: 461.84s
 - Data sources: dexscreener, geckoterminal, rugcheck, solana_rpc, solana_rpc_pumpswap, solana_rpc_raydium_v4, pumpfun_api, geckoterminal_dex_pools, solana_rpc_meteora_dbc, fomopad_registry
 
 ## Fresh pairs & graduating
 
-- Fresh scan at 2027-01-01 12:38:33 HST (2027-01-01T22:38:33Z) in 193.19s
+- Fresh scan at 2027-01-01 16:56:35 HST (2027-01-02T02:56:35Z) in 461.84s
 - Window: last 3600s
-- Discovered: 230 | in scope: 101 | gated: 2 | inspected: 2
-- Passed all 3: **0** | near passes: 2 | newly flagged: 0
+- Discovered: 229 | in scope: 102 | gated: 0 | inspected: 0
+- Passed all 3: **0** | near passes: 0 | newly flagged: 0
 
-- NEAR TEST `BN3tz6PHRxVJMt3hcshEoCuQsjnpj8cfNmDoAL9GGHdn` score=20 [Fomo](https://fomo.family/tokens/solana/BN3tz6PHRxVJMt3hcshEoCuQsjnpj8cfNmDoAL9GGHdn)
-  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
-  - WHY THIS COULD FAIL: Already up 895% in 24h - late entry risk even if under the blowoff cap
-- NEAR BTCWHL `3gfNPpLMxRXbqxpHsRMrh3CDLzK6p9dFkFxZmqybBAGS` score=32 [Fomo](https://fomo.family/tokens/solana/3gfNPpLMxRXbqxpHsRMrh3CDLzK6p9dFkFxZmqybBAGS)
-  - WHY THIS COULD FAIL: Mutable metadata: the team can still change name/image/links
-  - WHY THIS COULD FAIL: Only 0.0% of LP is locked/burned on a liquidity-weighted basis
 
 ## Coverage
 
